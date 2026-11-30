@@ -277,12 +277,13 @@ body.is-locked { overflow: hidden; }
 
 /* ---------- banner slider ---------- */
 .slider { position: relative; height: 504px; overflow: hidden; background: var(--blue-dark); }
+.slider__logo { position: absolute; top: 18px; right: 24px; z-index: 5; width: 132px; height: auto; pointer-events: none; }
 .slider__track { position: absolute; inset: 0; }
 .slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .8s ease, visibility 0s .8s; }
 .slide.is-active { opacity: 1; visibility: visible; transition: opacity .8s ease; }
 /* ảnh lật ngang để watermark ở góc ảnh nằm dưới lớp phủ sáng bên trái */
-.slide__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(-1.06, 1.06); transition: transform 7s linear; }
-.slide.is-active .slide__bg { transform: scale(-1, 1); }
+.slide__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); transition: transform 7s linear; }
+.slide.is-active .slide__bg { transform: scale(1); }
 .slide::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(232, 244, 253, .96) 0%, rgba(232, 244, 253, .88) 38%, rgba(232, 244, 253, 0) 68%); }
 .slide__in { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 60px; }
 .slide__kicker { display: inline-flex; align-items: center; gap: 8px; font: 700 15px/1.3 var(--f-head); text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
@@ -729,6 +730,7 @@ body.is-locked { overflow: hidden; }
   .logo__txt b { font-size: 20px; }
   .logo__txt small { font-size: 9.5px; }
   .slider { height: 420px; }
+  .slider__logo { top: 10px; right: 12px; width: 84px; }
   .slide::before { background: linear-gradient(180deg, rgba(232, 244, 253, .92) 0%, rgba(232, 244, 253, .85) 60%, rgba(232, 244, 253, .55) 100%); }
   .slide__in { justify-content: flex-start; padding-top: 34px; }
   .slide__kicker { font-size: 12.5px; }
