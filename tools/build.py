@@ -1614,6 +1614,7 @@ def main(source: str = "data"):
     remove_stale_pages(routes)
     normalize_existing_heads()
     link_catalog_cards()
+    sync_card_images()
     inline_home_css()
     defer_home_images()
     generate_404()
@@ -2023,6 +2024,11 @@ def load_catalog():
             "quote": "/" + card.select_one(".product__btn--fill")["href"].replace("../", "", 1),
             "learn": "/" + learn["href"].replace("../", "", 1) if learn and learn["href"].startswith("../") else "/san-pham/",
         })
+        # bài viết của máy có ảnh đại diện up qua CMS: dùng ảnh đó (như sync_card_images)
+        slug = out[-1]["learn"].strip("/")
+        cover = card_cover(slug) if slug and "/" not in slug else None
+        if cover:
+            out[-1]["image"] = card_image(slug, cover)[0]
     return out
 
 
@@ -2401,6 +2407,82 @@ def link_catalog_cards():
             return re.sub(r'(<a class="product__img[^"]*") href="[^"]*"(?: data-pick="[^"]*")?', rf'\1 href="{href}"', card, count=1)
 
         new = re.sub(r'<article class="product reveal"[^>]*>.*?</article>', fix, h, flags=re.S)
+        if new != h:
+            f.write_text(new, encoding="utf-8")
+
+
+CARD_IMG_DIR = "assets/img/cards"
+CARD_IMG_MAX = (750, 1000)  # khung tối đa (rộng, cao) của ảnh thẻ; thẻ hiển thị ~280px
+
+
+def card_cover(slug: str):
+    """Ảnh đại diện khách đã up qua CMS (assets/img/cms/<slug>/cover-*) của bài <slug>,
+    hoặc None. Ảnh đại diện cũ từ lúc chuyển web (assets/img/content/...) không tính:
+    thẻ sản phẩm giữ ảnh đã chọn tay."""
+    f = DATA / "posts" / f"{slug}.json"
+    if not f.exists():
+        return None
+    thumb = (json.loads(f.read_text(encoding="utf-8")).get("thumb") or "").lstrip("/")
+    if not thumb.startswith(f"assets/img/cms/{slug}/cover-") or not (SITE / thumb).exists():
+        return None
+    return thumb
+
+
+def card_image(slug: str, cover: str):
+    """Bản webp thu nhỏ của ảnh đại diện cho thẻ sản phẩm: assets/img/cards/<slug>-<tên ảnh>.webp.
+    Tên đổi khi khách đổi ảnh (CDN/trình duyệt không giữ ảnh cũ); bản của ảnh cũ bị xoá.
+    Trả về (đường dẫn, rộng, cao)."""
+    from PIL import Image, ImageOps
+    out_dir = SITE / CARD_IMG_DIR
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rel = f"{CARD_IMG_DIR}/{slug}-{Path(cover).stem}.webp"
+    out = SITE / rel
+    for old in out_dir.glob(f"{slug}-cover-*.webp"):
+        if old != out:
+            old.unlink()
+    if not out.exists():
+        with Image.open(SITE / cover) as im:
+            im = ImageOps.exif_transpose(im).convert("RGB")
+            im.thumbnail(CARD_IMG_MAX, Image.LANCZOS)
+            im.save(out, "WEBP", quality=80, method=6)
+    with Image.open(out) as im:
+        return rel, im.width, im.height
+
+
+def sync_card_images():
+    """Trang chủ và /san-pham/: thẻ máy trỏ tới bài viết có ảnh đại diện khách up qua CMS
+    thì dùng ảnh đó (bản webp thu nhỏ), để đổi ảnh đại diện trong CMS là thẻ đổi theo.
+    Chạy sau link_catalog_cards (cần href đã trỏ tới bài) và trước defer_home_images
+    (nhưng xử lý được cả ảnh đã đổi sang data-lazy ở lần build trước)."""
+    for path, rel in (("/", "index.html"), ("/san-pham/", "san-pham/index.html")):
+        f = SITE / rel
+        h = f.read_text(encoding="utf-8")
+        from_dir = page_dir(path)
+        prefix = "../" * len(from_dir.split("/")) if from_dir else ""
+
+        def fix(m):
+            a = m.group(0)
+            slug = m.group(1).replace("../", "").strip("/")
+            if "/" in slug:
+                return a
+            cover = card_cover(slug)
+            if not cover:
+                return a
+            src, w, hh = card_image(slug, cover)
+            src = prefix + src
+
+            def img(t):
+                t = re.sub(r'(\s(?:data-lazy|src)=")(?!data:)[^"]+"', rf'\g<1>{src}"', t)
+                if 'width="600" height="600"' in t:  # /san-pham/: khung vuông cố định
+                    return t
+                t = re.sub(r'\swidth="\d+"', f' width="{w}"', t, count=1)
+                t = re.sub(r'\sheight="\d+"', f' height="{hh}"', t, count=1)
+                return re.sub(r"viewBox='0 0 \d+ \d+'", f"viewBox='0 0 {w} {hh}'", t)
+
+            return re.sub(r"<img\b[^>]*>", lambda x: img(x.group(0)), a)
+
+        new = re.sub(r'<a class="product__img[^"]*" href="([^"]+)">.*?</a>(?=\s*<div class="product__txt">)',
+                     fix, h, flags=re.S)
         if new != h:
             f.write_text(new, encoding="utf-8")
 
