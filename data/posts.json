@@ -3251,12 +3251,12 @@
   },
   {
     "slug": "tiet-kiem-hon-voi-tram-nghien-da-di-dong",
-    "title": "Tiết kiệm hơn với trạm nghiền đá di động",
-    "description": "Trạm nghiền đá di động – là thiết bị phổ biến trong lĩnh vực xây dựng, với tính năng làm giảm kích thước các loại vật liệu như đá, khoáng sản.",
+    "title": "Tiết kiệm hơn với trạm nghiền đá di động phục vụ cho các dự án",
+    "description": "Khám phá lợi ích tuyệt vời và giải pháp tiết kiệm chi phí hiệu quả từ trạm nghiền đá di động phục vụ cho các dự án xây dựng, giao thông lớn.",
     "section": "tb-di-dong",
     "date": "2021-09-27T11:03:51+00:00",
-    "modified": "2022-10-21T04:13:23+00:00",
-    "thumb": "assets/img/content/4290c1da81b9f5.webp",
+    "modified": "2026-12-02T07:07:09+00:00",
+    "thumb": "assets/img/cms/tiet-kiem-hon-voi-tram-nghien-da-di-dong/cover-1796194848104.jpg",
     "tags": [
       "bang-tai-di-dong",
       "bazan",
@@ -3267,7 +3267,8 @@
       "thach-anh",
       "tram-nghien-da-di-dong"
     ],
-    "legacy_categories": []
+    "legacy_categories": [],
+    "smart": true
   },
   {
     "slug": "cat-nghien-module-va-cong-nghe-rua-cat-tcvn",
