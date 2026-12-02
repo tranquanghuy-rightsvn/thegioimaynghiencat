@@ -321,11 +321,11 @@
   {
     "slug": "may-nghien-bua-trong-day-chuyen-nghien-da-xay-dung",
     "title": "MÁY NGHIỀN BÚA TRONG DÂY CHUYỀN NGHIỀN ĐÁ XÂY DỰNG",
-    "description": "Bài viết giới thiệu chi tiết về đặc điểm của máy nghiền búa trong dây chuyền nghiền đá xây dựng, một thiết bị quan trọng",
+    "description": "Tìm hiểu chi tiết về máy nghiền búa trong dây chuyền nghiền đá xây dựng: cấu tạo, nguyên lý hoạt động, ưu nhược điểm và vai trò quan trọng trong sản xuất.",
     "section": "tb-nghien-da",
     "date": "2024-11-29T08:10:13+00:00",
-    "modified": "2024-11-29T08:23:57+00:00",
-    "thumb": "assets/img/content/c3a84266d1b08f.webp",
+    "modified": "2026-12-02T07:12:27+00:00",
+    "thumb": "assets/img/cms/may-nghien-bua-trong-day-chuyen-nghien-da-xay-dung/cover-1796195349186.jpg",
     "tags": [
       "bao-gia-may-nghien-cat",
       "cat-nhan-tao",
@@ -333,7 +333,8 @@
       "may-nghien-cat",
       "may-nghien-ham"
     ],
-    "legacy_categories": []
+    "legacy_categories": [],
+    "smart": true
   },
   {
     "slug": "loi-ich-cua-viec-su-dung-may-nghien-da-trong-xay-dung",
