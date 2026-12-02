@@ -4806,10 +4806,10 @@
   {
     "slug": "may-lam-cat-nhan-tao",
     "title": "Máy làm cát nhân tạo",
-    "description": "Ưu điểm của máy làm cát nhân tạo. Tỷ lệ đá vo/cát có thể điều chỉnh được, tỷ lệ cát có thể lên đến 35%-50%.",
+    "description": "Tìm hiểu ưu điểm vượt trội của máy làm cát nhân tạo Thanh Long JSC. Tỷ lệ cát lên đến 35%-50%, tiết kiệm điện năng vượt trội và tối ưu chi phí đầu tư.",
     "section": "tb-lam-cat",
     "date": "2018-09-09T04:04:44+00:00",
-    "modified": "2026-12-02T06:48:48+00:00",
+    "modified": "2026-12-02T06:53:47+00:00",
     "thumb": "assets/img/cms/may-lam-cat-nhan-tao/cover-1796193886093.jpg",
     "tags": [
       "bao-gia-may-nghien-cat",
@@ -4828,7 +4828,8 @@
     ],
     "legacy_categories": [
       "video"
-    ]
+    ],
+    "smart": true
   },
   {
     "slug": "may-nghien-cat-nhan-tao-la-gi-so-sanh-cat-nhan-tao-cat-tu-nhien",
