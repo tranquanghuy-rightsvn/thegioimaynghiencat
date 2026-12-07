@@ -2889,18 +2889,19 @@
   },
   {
     "slug": "ban-giao-tram-nghien-da-150-tan-gio",
-    "title": "Bàn giao trạm nghiền đá 150 tấn/giờ",
-    "description": "thiết bị nghiền sàng tại Việt Nam đã bàn giao hoàn chỉnh và đưa vào sử dụng dây chuyền nghiền đá xây dựng với công suất 150 tấn/h",
+    "title": "Trạm nghiền đá 150 tấn/giờ tại Bình Thuận",
+    "description": "Bàn giao trạm nghiền đá 150 tấn/giờ tại Bình Thuận do Thanh Long JSC cung cấp, phục vụ cao tốc Cam Lâm Vĩnh Hảo và trạm bê tông.",
     "section": "du-an",
     "date": "2021-10-13T07:55:39+00:00",
-    "modified": "2022-10-21T04:33:29+00:00",
-    "thumb": "assets/img/content/a3b4900c9a3623.webp",
+    "modified": "2026-12-07T09:42:46+00:00",
+    "thumb": "assets/img/cms/ban-giao-tram-nghien-da-150-tan-gio/cover-1796635938827.jpg",
     "tags": [
       "bao-gia-may-day-chuyen-may-nghien-da-xay-dung",
       "day-chuyen-may-nghien-da",
       "day-chuyen-may-nghien-da-150"
     ],
-    "legacy_categories": []
+    "legacy_categories": [],
+    "smart": true
   },
   {
     "slug": "cac-loai-may-nghien-da-ban-chay-nhat-nam-2021",
