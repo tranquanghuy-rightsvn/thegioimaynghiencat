@@ -1,6 +1,6 @@
 {
   "kept": 1061,
-  "generated_routes": 1113,
+  "generated_routes": 1115,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
@@ -8,6 +8,7 @@
     "/nhan-bao-gia/page/26/",
     "/nhan-bao-gia/page/27/",
     "/nhan-bao-gia/page/28/",
+    "/sang-rung-phan-loai-trong-day-chuyen-nghien-da/",
     "/tag/bao-gia-may-nghien-cat/page/6/",
     "/tag/cat-nhan-tao/page/10/",
     "/tag/cat-tu-nhien/page/4/",
@@ -21,6 +22,6 @@
     "/tag/may-vo-da/page/3/",
     "/top-5-nha-san-xuat-may-nghien-da-trung-quoc-dang-tham-khao/"
   ],
-  "primary_posts": 244,
+  "primary_posts": 245,
   "tags": 708
 }
