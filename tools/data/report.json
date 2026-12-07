@@ -1,9 +1,10 @@
 {
   "kept": 1061,
-  "generated_routes": 1116,
+  "generated_routes": 1117,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
+    "/day-chuyen-nghien-da-voi-cong-suat-650tph-tai-thanh-hoa/",
     "/du-an-day-chuyen-nghien-da-cong-suat-350tph-da-granite/",
     "/kinh-nghiem-dau-tu-tram-nghien-da-650-tph-tai-thanh-hoa/",
     "/nhan-bao-gia/page/26/",
@@ -23,6 +24,6 @@
     "/tag/may-vo-da/page/3/",
     "/top-5-nha-san-xuat-may-nghien-da-trung-quoc-dang-tham-khao/"
   ],
-  "primary_posts": 246,
+  "primary_posts": 247,
   "tags": 708
 }
