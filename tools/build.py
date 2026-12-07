@@ -2430,15 +2430,17 @@ def card_cover(slug: str):
 
 def card_image(slug: str, cover: str):
     """Bản webp thu nhỏ của ảnh đại diện cho thẻ sản phẩm: assets/img/cards/<slug>-<tên ảnh>.webp.
-    Tên đổi khi khách đổi ảnh (CDN/trình duyệt không giữ ảnh cũ); bản của ảnh cũ bị xoá.
+    Tên đổi khi khách đổi ảnh (CDN/trình duyệt không giữ ảnh cũ); bản của ảnh cũ bị xoá,
+    trừ khi trang chủ còn dùng.
     Trả về (đường dẫn, rộng, cao)."""
     from PIL import Image, ImageOps
     out_dir = SITE / CARD_IMG_DIR
     out_dir.mkdir(parents=True, exist_ok=True)
     rel = f"{CARD_IMG_DIR}/{slug}-{Path(cover).stem}.webp"
     out = SITE / rel
+    home = (SITE / "index.html").read_text(encoding="utf-8")  # trang chủ sửa tay, có thể còn dùng ảnh cũ
     for old in out_dir.glob(f"{slug}-cover-*.webp"):
-        if old != out:
+        if old != out and old.name not in home:
             old.unlink()
     if not out.exists():
         with Image.open(SITE / cover) as im:
@@ -2450,11 +2452,12 @@ def card_image(slug: str, cover: str):
 
 
 def sync_card_images():
-    """Trang chủ và /san-pham/: thẻ máy trỏ tới bài viết có ảnh đại diện khách up qua CMS
+    """/san-pham/: thẻ máy trỏ tới bài viết có ảnh đại diện khách up qua CMS
     thì dùng ảnh đó (bản webp thu nhỏ), để đổi ảnh đại diện trong CMS là thẻ đổi theo.
+    KHÔNG đụng trang chủ: ảnh thẻ ở trang chủ thay bằng tay trong html/index.html (2026-12-02).
     Chạy sau link_catalog_cards (cần href đã trỏ tới bài) và trước defer_home_images
     (nhưng xử lý được cả ảnh đã đổi sang data-lazy ở lần build trước)."""
-    for path, rel in (("/", "index.html"), ("/san-pham/", "san-pham/index.html")):
+    for path, rel in (("/san-pham/", "san-pham/index.html"),):
         f = SITE / rel
         h = f.read_text(encoding="utf-8")
         from_dir = page_dir(path)
