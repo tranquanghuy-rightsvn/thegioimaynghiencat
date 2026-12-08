@@ -40,12 +40,15 @@ def render_many(smarts: dict) -> dict:
     return {k: (f'<div class="smc-root smc-a">{smarts[k]["html"]}</div>', css) for k, css in zip(keys, scoped)}
 
 
+SMART_VER = "20261208a"  # tăng khi sửa assets/css/smart.css hoặc assets/js/smart.js (cache 1 năm)
+
+
 def head_tags(css: str, depth: int) -> str:
     """Tags for <head> of a page that shows Smart content (paths relative to the page)."""
     up = "../" * depth
     style = f"\n  <style>{css}</style>" if css else ""
-    return f'<link rel="stylesheet" href="{up}assets/css/smart.css">{style}'
+    return f'<link rel="stylesheet" href="{up}assets/css/smart.css?v={SMART_VER}">{style}'
 
 
 def body_tags(depth: int) -> str:
-    return f'<script src="{"../" * depth}assets/js/smart.js" defer></script>'
+    return f'<script src="{"../" * depth}assets/js/smart.js?v={SMART_VER}" defer></script>'

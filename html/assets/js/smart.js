@@ -126,8 +126,21 @@
     show(index);
   }
 
+  var YT_ID = /(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/;
+
+  /* Ô video chưa có ảnh xem trước: lấy ảnh thu nhỏ của YouTube làm nền (ô nhỏ chỉ chứa nút thì gắn lên khung cha). */
+  function videoThumb(v) {
+    var m = (v.getAttribute('data-smc-video') || '').match(YT_ID);
+    if (!m || v.querySelector('img')) return;
+    var box = v.offsetHeight < 120 && v.parentElement && v.parentElement.offsetHeight > v.offsetHeight ? v.parentElement : v;
+    box.style.backgroundImage = 'linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.45)), url("https://i.ytimg.com/vi/' + m[1] + '/hqdefault.jpg")';
+    box.style.backgroundSize = 'cover';
+    box.style.backgroundPosition = 'center';
+    box.classList.add('smc-video-thumbed');
+  }
+
   function videoHtml(url) {
-    var m = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/);
+    var m = url.match(YT_ID);
     if (m) return '<iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>';
     m = url.match(/vimeo\.com\/(\d+)/);
     if (m) return '<iframe src="https://player.vimeo.com/video/' + m[1] + '?autoplay=1" allow="autoplay; fullscreen" allowfullscreen title="Video"></iframe>';
@@ -144,6 +157,7 @@
     root.classList.add('smc-js');
     each(root, '[data-smc-slider]', slider);
     each(root, '[data-smc-tabs]', tabs);
+    each(root, '[data-smc-video]', videoThumb);
 
     root.addEventListener('click', function (e) {
       var z = e.target.closest('[data-smc-zoom]');
@@ -157,9 +171,13 @@
         return;
       }
       var v = e.target.closest('[data-smc-video]');
+      var tb = e.target.closest('.smc-video-thumbed');
+      if (!v && tb) v = tb.querySelector('[data-smc-video]');
       if (v && root.contains(v) && !v.classList.contains('is-playing')) {
         var player = videoHtml(v.getAttribute('data-smc-video') || '');
         v.classList.add('is-playing');
+        var box = v.classList.contains('smc-video-thumbed') ? v : v.parentElement;
+        if (box && box.classList.contains('smc-video-thumbed')) box.style.backgroundImage = 'none';
         if (typeof player === 'string') v.innerHTML = player;
         else { v.innerHTML = ''; v.appendChild(player); }
       }
