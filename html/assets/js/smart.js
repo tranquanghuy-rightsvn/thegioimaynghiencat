@@ -152,6 +152,19 @@
     return v;
   }
 
+  // Khung video AI thiết kế thường tự giữ tỉ lệ (padding-bottom / aspect-ratio / chiều cao cố định). Nếu trình phát
+  // nằm trong luồng thì khung bị cao gấp đôi (nửa dưới trống) hoặc thừa viền đen: khi đó cho trình phát phủ kín khung.
+  function fitPlayer(v) {
+    var p = v.firstElementChild;
+    if (!p || getComputedStyle(p).position !== 'static') return;
+    var playerH = p.getBoundingClientRect().height;
+    var before = v.getBoundingClientRect().height;
+    if (Math.abs(before - playerH) < 2) return; // khung ôm vừa trình phát: không cần làm gì
+    v.classList.add('smc-v-fill');
+    // Khung không có chiều cao riêng (sụp khi trình phát ra khỏi luồng): để trình phát tự quyết như cũ.
+    if (v.getBoundingClientRect().height < 40) v.classList.remove('smc-v-fill');
+  }
+
   function init(root) {
     if (root.classList.contains('smc-js')) return;
     root.classList.add('smc-js');
@@ -180,6 +193,7 @@
         if (box && box.classList.contains('smc-video-thumbed')) box.style.backgroundImage = 'none';
         if (typeof player === 'string') v.innerHTML = player;
         else { v.innerHTML = ''; v.appendChild(player); }
+        fitPlayer(v);
       }
     });
 

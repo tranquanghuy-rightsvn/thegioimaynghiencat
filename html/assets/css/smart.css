@@ -123,6 +123,28 @@
   cursor: pointer;
 }
 
+/* Đang phát: khung video giãn hết chỗ của nó. AI hay đặt [data-smc-video] trong một khung flex căn giữa;
+ * khi đó phần tử co theo nút bấm và trình phát chỉ còn ~300px. Kích thước AI đặt riêng (max-width...) vẫn thắng. */
+.smc-root.smc-root.smc-root :where([data-smc-video].is-playing) {
+  align-self: stretch;
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+}
+
+/* smart.js gắn khi khung video tự có chiều cao (padding-bottom / aspect-ratio): trình phát phủ kín khung. */
+.smc-root.smc-root.smc-root .smc-v-fill {
+  position: relative;
+}
+
+.smc-root.smc-root.smc-root .smc-v-fill > :where(iframe, video) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
 .smc-root.smc-root.smc-root :where([data-smc-video]) > :where(iframe, video) {
   display: block;
   width: 100%;

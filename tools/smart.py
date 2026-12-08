@@ -40,7 +40,7 @@ def render_many(smarts: dict) -> dict:
     return {k: (f'<div class="smc-root smc-a">{smarts[k]["html"]}</div>', css) for k, css in zip(keys, scoped)}
 
 
-SMART_VER = "20261208a"  # tăng khi sửa assets/css/smart.css hoặc assets/js/smart.js (cache 1 năm)
+SMART_VER = "20261208b"  # tăng khi sửa assets/css/smart.css hoặc assets/js/smart.js (cache 1 năm)
 
 
 def head_tags(css: str, depth: int) -> str:
