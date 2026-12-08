@@ -5,7 +5,7 @@
     "description": "Dây chuyền nghiền đá granite 350 tấn/giờ Bình Phước, triển khai 05/2025: đá nguyên khai 700mm ra đá 0x4, 1x2, 2x4, mi sàng và cát nghiền đã rửa.",
     "section": "du-an",
     "date": "2026-12-08T07:14:55+00:00",
-    "modified": "2026-12-08T07:14:55+00:00",
+    "modified": "2026-12-08T07:20:26+00:00",
     "thumb": "assets/img/cms/day-chuyen-nghien-da-granite-350-tan-gio-binh-phuoc/cover-1796700008000.jpg",
     "tags": [
       "day-chuyen-may-nghien-da",
@@ -13,7 +13,8 @@
       "cat-nghien",
       "may-rua-cat"
     ],
-    "legacy_categories": []
+    "legacy_categories": [],
+    "smart": true
   },
   {
     "slug": "may-nghien-da-cong-suat-nho-giai-phap-tai-che-tai-dong-nai",
