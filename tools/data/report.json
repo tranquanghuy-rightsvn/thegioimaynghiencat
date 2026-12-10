@@ -1,6 +1,6 @@
 {
   "kept": 1061,
-  "generated_routes": 1121,
+  "generated_routes": 1122,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
@@ -25,8 +25,9 @@
     "/tag/may-nghien-con/page/7/",
     "/tag/may-nghien-da-xay-dung/page/4/",
     "/tag/may-vo-da/page/3/",
-    "/top-5-nha-san-xuat-may-nghien-da-trung-quoc-dang-tham-khao/"
+    "/top-5-nha-san-xuat-may-nghien-da-trung-quoc-dang-tham-khao/",
+    "/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/"
   ],
-  "primary_posts": 249,
+  "primary_posts": 250,
   "tags": 708
 }
