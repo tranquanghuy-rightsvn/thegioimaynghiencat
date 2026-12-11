@@ -1,9 +1,10 @@
 {
   "kept": 1061,
-  "generated_routes": 1122,
+  "generated_routes": 1123,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
+    "/bao-gia-may-nghien-cat-nhan-tao-moi-nhat-cap-nhat-2026-tu-van-cau-hinh-tron-goi/",
     "/day-chuyen-nghien-da-granite-350-tan-gio-binh-phuoc/",
     "/day-chuyen-nghien-da-voi-cong-suat-650tph-tai-thanh-hoa/",
     "/du-an-day-chuyen-nghien-da-cong-suat-350tph-da-granite/",
@@ -28,6 +29,6 @@
     "/top-5-nha-san-xuat-may-nghien-da-trung-quoc-dang-tham-khao/",
     "/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/"
   ],
-  "primary_posts": 250,
+  "primary_posts": 251,
   "tags": 708
 }
