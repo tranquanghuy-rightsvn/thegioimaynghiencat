@@ -1,0 +1,106 @@
+{
+  "_note": "Khung bài dự án (mẫu theo trang dự án của daivietjsc.com.vn). Mỗi khối trong 'blocks' theo thứ tự hiển thị. Khối {'type':'smart','section':N} lấy nguyên mục N (thứ N trong các <section>) của Smart content bài viết; {'type':'smart','part':'intro'} lấy các đoạn mở đầu. Phần nào bài không có dữ liệu thì dùng Smart content thay vào.",
+  "hero": {
+    "image": "assets/img/cms/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/content-3.jpg",
+    "title_lines": ["Triển khai dự án dây chuyền nghiền đá", "650TPH tại Thanh Hóa"]
+  },
+  "blocks": [
+    {"type": "smart", "part": "intro"},
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/content-2.jpg",
+      "image_alt": "Bối cảnh trước khi lắp đặt dây chuyền nghiền đá tại Thanh Hóa",
+      "badge": "Hiện trạng trước khi lắp đặt",
+      "items": [
+        {"title": "Hiện trạng", "list": [
+          "Mỏ đá tại Thanh Hóa, nguyên liệu là đá Riolit (Rhyolite)",
+          "Cường độ kháng nén UCS tham khảo 1.000–1.200 kgf/cm²",
+          "Đá nguyên khai kích thước 0–900 mm"
+        ]},
+        {"title": "Nhu cầu", "list": [
+          "Sản xuất vật liệu xây dựng công suất lớn",
+          "Cung cấp đá xây dựng và cấp phối đá dăm",
+          "Phục vụ công trình giao thông, xây dựng và hạ tầng"
+        ]},
+        {"title": "Mục tiêu dự án", "list": [
+          "Công suất phương án 650 TPH",
+          "Nâng cao năng suất, đa dạng hóa sản phẩm đầu ra",
+          "Tối ưu chi phí sản xuất trên mỗi tấn đá thành phẩm"
+        ]}
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {"title": "Nguyên liệu", "list": ["Đá Riolit (Rhyolite)", "UCS 1.000–1.200 kgf/cm²", "Đá đầu vào 0–900 mm"]},
+        {"title": "Công suất", "list": ["Thiết kế 650 TPH", "5.200–6.500 tấn/ngày khi chạy 8–10 giờ", "Cân bằng công suất giữa các thiết bị"]},
+        {"title": "Sản phẩm", "list": ["Cấp phối đá dăm Base B 0–40 mm", "Đá mi 0–5 mm", "Đá xây dựng 5–10, 10–20, 20–40 mm"]},
+        {"title": "Vận hành", "list": ["Tối ưu điện năng, vật tư tiêu hao", "Đồng bộ các công đoạn nghiền sàng", "Thuận tiện vận hành và bảo trì"]}
+      ],
+      "bar_title": "Bài toán đặt ra:",
+      "bar_text": "Xử lý đá Riolit nguyên khai kích thước lớn đến 900 mm, cân bằng công suất giữa các thiết bị và kiểm soát tải tuần hoàn để dây chuyền đạt 650 TPH."
+    },
+    {
+      "type": "smart", "section": 3, "layout": "split", "image_side": "left",
+      "image": {"src": "assets/img/cms/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/content-1.jpg", "alt": "Cụm máy nghiền côn trong dây chuyền nghiền đá 650TPH tại Thanh Hóa", "caption": "Cụm thiết bị nghiền sàng của dây chuyền 650TPH"}
+    },
+    {"type": "smart", "section": 5, "layout": "split"},
+    {
+      "type": "products",
+      "title": "Thành phẩm đầu ra",
+      "items": [
+        {"name": "Cấp phối đá dăm Base B", "size": "0–40 mm", "image": "assets/img/aggregates/base-b-0-40.webp"},
+        {"name": "Đá mi", "size": "0–5 mm", "image": "assets/img/aggregates/da-mi-0-5.webp"},
+        {"name": "Đá xây dựng", "size": "5–10 mm", "image": "assets/img/aggregates/da-5-10.webp"},
+        {"name": "Đá xây dựng", "size": "10–20 mm", "image": "assets/img/aggregates/da-10-20.webp"},
+        {"name": "Đá xây dựng", "size": "20–40 mm", "image": "assets/img/aggregates/da-20-40.webp"}
+      ],
+      "credits": [
+        {"text": "James St. John (CC BY 2.0)", "url": "https://commons.wikimedia.org/wiki/File:Crushed_limestone_gravel_piles_(Maxville_Limestone,_Mississippian;_quarry_near_East_Fultonham,_Muskingum_County,_Ohio,_USA)_10_(44321810244).jpg"},
+        {"text": "Thamizhpparithi Maari (CC BY-SA 4.0)", "url": "https://commons.wikimedia.org/wiki/File:M-Sand_in_Salem.jpg"},
+        {"text": "các ảnh còn lại CC0", "url": "https://commons.wikimedia.org/wiki/File:Crushed_Granite_Texture.jpg"}
+      ],
+      "note": "Các nhóm sản phẩm hướng đến phục vụ nhu cầu thi công đường giao thông, sản xuất bê tông và xây dựng hạ tầng."
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {"icon": "speed", "label": "Công suất phương án", "value": "650", "unit": "Tấn/giờ"},
+        {"icon": "box", "label": "Thành phẩm đầu ra", "value": "5", "unit": "Loại"},
+        {"icon": "stone", "label": "Kích thước đá đầu vào", "value": "0–900", "unit": "mm"},
+        {"icon": "calendar", "label": "Năng lực xử lý lý thuyết", "value": "5.200–6.500", "unit": "Tấn/ngày (8–10 giờ)"}
+      ],
+      "checks": [
+        "Xử lý đá nguyên khai đến 900 mm",
+        "Đa dạng hóa đá thành phẩm",
+        "Tối ưu điện năng và vật tư tiêu hao",
+        "Đồng bộ các công đoạn nghiền sàng"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {"src": "assets/img/cms/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/content-1.jpg", "alt": "Dây chuyền nghiền đá 650TPH tại Thanh Hóa"},
+        {"src": "assets/img/cms/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/content-3.jpg", "alt": "Mặt bằng bố trí và tập kết thiết bị"},
+        {"src": "assets/img/cms/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/content-2.jpg", "alt": "Bối cảnh trước khi lắp đặt dây chuyền nghiền đá tại Thanh Hóa"}
+      ]
+    },
+    {
+      "type": "smart", "section": 6,
+      "contact": {
+        "slogan": "Đầu tư đúng công nghệ – Tối ưu chi phí trên từng tấn đá thành phẩm.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {"icon": "phone", "label": "Hotline", "value": "0912 712 772", "href": "tel:0912712772", "main": true},
+          {"icon": "chat", "label": "Chat Zalo", "value": "0912 712 772", "href": "https://zalo.me/0912712772"},
+          {"icon": "quote", "label": "Nhận báo giá", "value": "Gửi yêu cầu", "href": "/lien-he/#contactForm"},
+          {"icon": "globe", "label": "Website", "value": "thegioimaynghienda.com", "href": "https://thegioimaynghienda.com/"}
+        ]
+      }
+    }
+  ]
+}

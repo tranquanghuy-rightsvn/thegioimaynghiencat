@@ -37,6 +37,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 
 import smart as smart_mod  # tools/smart.py - Smart content rendering
+import project as project_mod  # tools/project.py - bài dự án theo khung (data/projects/)
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "html"  # deployable website (Cloudflare serves this folder)
@@ -1832,6 +1833,16 @@ def generate_article(path, post, model, by_section, routes):
 {related_html}
 {cta_band(from_dir)}"""
 
+    # bài dự án có khung riêng (data/projects/<slug>.json) -> bố cục trang dự án
+    pcfg = project_mod.load(path.strip("/")) if post["section"] == "du-an" else None
+    if pcfg:
+        body = project_mod.render(
+            pcfg, post=post, smart_html=(post.get("smart") or {}).get("html", ""),
+            crumbs_html=crumbs(cr, from_dir),
+            rel=lambda pth: rel_url(from_dir, "/" + pth.lstrip("/")),
+            to_page=lambda h: cms_body(h, from_dir),
+            image_size=lambda pth: image_size(pth.lstrip("/"))) + "\n" + related_html + "\n" + cta_band(from_dir)
+
     desc = seo_description(post["description"], f"{post['title']} – tư vấn kỹ thuật và báo giá từ Thanh Long JSC.")
     dt = post["dt"]
     jsonld = [
@@ -1861,8 +1872,10 @@ def generate_article(path, post, model, by_section, routes):
                                 jsonld=jsonld, noindex=noindex, og_type="article",
                                 image=post["thumb"],
                                 published=dt.isoformat() if dt else "", modified=post["modified"],
-                                extra_head=("\n  " + smart_mod.head_tags(smart[1], depth)) if smart else "",
-                                extra_body=("\n  " + smart_mod.body_tags(depth)) if smart else ""))
+                                extra_head=(("\n  " + smart_mod.head_tags(smart[1], depth)) if smart else "")
+                                + (("\n  " + project_mod.head_tags(depth)) if pcfg else ""),
+                                extra_body=(("\n  " + smart_mod.body_tags(depth)) if smart else "")
+                                + (("\n  " + project_mod.body_tags(depth)) if pcfg else "")))
 
 
 # ---------------------------------------------------------------------------
