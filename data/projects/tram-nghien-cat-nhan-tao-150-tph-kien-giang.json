@@ -1,0 +1,203 @@
+{
+  "hero": {
+    "image": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/hero.jpg",
+    "title_lines": [
+      "Trạm nghiền cát nhân tạo 150 TPH",
+      "cho trạm trộn Asphalt tại Kiên Giang"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "smart",
+      "part": "intro"
+    },
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-2-wide.jpg",
+      "image_alt": "Mặt bằng trước khi lắp đặt trạm nghiền cát nhân tạo tại Kiên Giang",
+      "badge": "Mặt bằng trước khi lắp đặt",
+      "items": [
+        {
+          "title": "Hiện trạng",
+          "list": [
+            "Nguồn đá dăm Granite 0–40 mm sẵn có",
+            "Cát tự nhiên tại Tây Nam Bộ khan hiếm, giá biến động"
+          ]
+        },
+        {
+          "title": "Nhu cầu",
+          "list": [
+            "Nguồn cốt liệu mịn ổn định, chủ động",
+            "Cát đạt yêu cầu cho bê tông nhựa nóng",
+            "Phục vụ hạ tầng giao thông Đồng bằng sông Cửu Long"
+          ]
+        },
+        {
+          "title": "Mục tiêu dự án",
+          "list": [
+            "Công suất phương án 150 TPH",
+            "Chuyển hóa 100% đá đầu vào thành cát nhân tạo"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {
+          "title": "Nguyên liệu",
+          "list": [
+            "Đá Granite",
+            "UCS 1.200–1.800 kgf/cm²",
+            "Đá đầu vào 0–40 mm"
+          ]
+        },
+        {
+          "title": "Công suất",
+          "list": [
+            "Thiết kế 150 TPH",
+            "1.200–1.500 tấn/ngày khi chạy 8–10 giờ"
+          ]
+        },
+        {
+          "title": "Sản phẩm",
+          "list": [
+            "100% cát nhân tạo",
+            "Chuyên dụng cho trạm trộn Asphalt"
+          ]
+        },
+        {
+          "title": "Vận hành",
+          "list": [
+            "Nghiền khô, mạch tuần hoàn khép kín",
+            "Giảm điện năng và vật tư hao mòn"
+          ]
+        }
+      ],
+      "bar_title": "Bài toán đặt ra:",
+      "bar_text": "Nghiền đá Granite cứng 0–40 mm thành 100% cát nhân tạo, cấp phối ổn định và kiểm soát được bụi mịn để cấp trực tiếp cho trạm trộn Asphalt."
+    },
+    {
+      "type": "smart",
+      "section": 2,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "smart",
+      "section": 3
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {
+          "icon": "speed",
+          "label": "Công suất phương án",
+          "value": "150",
+          "unit": "Tấn/giờ"
+        },
+        {
+          "icon": "box",
+          "label": "Tỷ lệ thành phẩm là cát",
+          "value": "100",
+          "unit": "%"
+        },
+        {
+          "icon": "stone",
+          "label": "Kích thước đá đầu vào",
+          "value": "0–40",
+          "unit": "mm"
+        },
+        {
+          "icon": "calendar",
+          "label": "Năng lực cung ứng theo thiết kế",
+          "value": "1.200–1.500",
+          "unit": "Tấn/ngày (8–10 giờ)"
+        }
+      ],
+      "checks": [
+        "Không cần nghiền hàm, nghiền côn sơ cấp",
+        "Tuần hoàn khép kín hạt quá cỡ",
+        "Nghiền khô, giữ bột đá có lợi",
+        "Đáp ứng trạm trộn 120–240 TPH"
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 4,
+      "layout": "split"
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {
+          "src": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-3.jpg",
+          "alt": "Cụm nghiền, sàng và băng tải trạm nghiền cát 150 TPH tại Kiên Giang"
+        },
+        {
+          "src": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-1.jpg",
+          "alt": "Băng tải và bãi vật liệu tại trạm nghiền Kiên Giang"
+        },
+        {
+          "src": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-4.jpg",
+          "alt": "Tập kết băng tải và thiết bị trong quá trình lắp đặt"
+        },
+        {
+          "src": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-2.jpg",
+          "alt": "Mặt bằng trước khi lắp đặt trạm nghiền"
+        },
+        {
+          "src": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-5.jpg",
+          "alt": "Đá Granite dăm tại công trường Kiên Giang"
+        },
+        {
+          "src": "assets/img/cms/tram-nghien-cat-nhan-tao-150-tph-kien-giang/content-6.jpg",
+          "alt": "Đá Granite dăm cỡ nhỏ tại công trường Kiên Giang"
+        }
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 5
+    },
+    {
+      "type": "smart",
+      "section": 6,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá dây chuyền nghiền cát nhân tạo.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {
+            "icon": "phone",
+            "label": "Hotline",
+            "value": "0912 712 772",
+            "href": "tel:0912712772",
+            "main": true
+          },
+          {
+            "icon": "chat",
+            "label": "Chat Zalo",
+            "value": "0912 712 772",
+            "href": "https://zalo.me/0912712772"
+          },
+          {
+            "icon": "quote",
+            "label": "Nhận báo giá",
+            "value": "Gửi yêu cầu",
+            "href": "/lien-he/#contactForm"
+          },
+          {
+            "icon": "globe",
+            "label": "Website",
+            "value": "thegioimaynghienda.com",
+            "href": "https://thegioimaynghienda.com/"
+          }
+        ]
+      }
+    }
+  ]
+}

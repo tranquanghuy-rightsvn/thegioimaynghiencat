@@ -206,7 +206,7 @@ def render(cfg: dict, *, post: dict, smart_html: str, crumbs_html: str, rel, to_
     intro, sections = smart_parts(smart_html)
     hero = cfg.get("hero", {})
     lines = hero.get("title_lines") or [post["title"]]
-    h1 = "<br>".join(esc(x) for x in lines)
+    h1 = " <br>".join(esc(x) for x in lines)  # có dấu cách: mobile ẩn <br>
     hero_html = f"""    <section class="pj-hero">
       {img(hero.get("image") or post["thumb"], post["title"], lazy=False).replace("<img ", '<img class="pj-hero-bg" ', 1)}
       <div class="container pj-hero-in">{crumbs_html}<h1 class="pj-hero-title">{h1}</h1></div>
