@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-5.jpg",
+    "title_lines": [
+      "Dây chuyền nghiền đá Bazan 350TPH",
+      "tại Biên Hòa"
+    ]
+  },
+  "blocks": [
+    {"type": "smart", "part": "intro"},
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-1.jpg",
+      "image_alt": "Mặt bằng mỏ đá Bazan Biên Hòa khi bắt đầu lắp đặt dây chuyền nghiền 350TPH",
+      "badge": "Mặt bằng khi bắt đầu lắp đặt",
+      "items": [
+        {"title": "Thực tế tại mỏ", "list": [
+          "Mỏ đá khu vực Biên Hòa (Đồng Nai), khai thác đá Bazan",
+          "Đá Bazan cứng, UCS 1.300–1.450 kg/cm², độ mài mòn cao",
+          "Đá nổ mìn nguyên khai, cục lớn nhất tới 700 mm"]},
+        {"title": "Nhu cầu", "list": [
+          "Dây chuyền 350 tấn/giờ cấp đá cho công trình giao thông, khu công nghiệp, trạm trộn bê tông quanh Biên Hòa",
+          "Đá thành phẩm sạch, đều cỡ, hạn chế hạt dẹt",
+          "Thiết bị chạy ổn định, chịu mài mòn tốt"]},
+        {"title": "Mục tiêu dự án", "list": [
+          "Công suất chạy thực tế đạt 350 TPH",
+          "Nghiền gọn đá nguyên khai tới 700 mm",
+          "Giảm tiền điện và phụ tùng hao mòn trên mỗi tấn đá"]}
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {"title": "Nguyên liệu", "list": ["Đá Bazan", "UCS 1.300–1.450 kg/cm²", "Đá nguyên khai, tối đa 700 mm"]},
+        {"title": "Công suất", "list": ["Thiết kế 350 TPH", "2.800–3.500 tấn/ngày khi chạy 8–10 giờ", "Chia tải hợp lý qua từng cấp nghiền"]},
+        {"title": "Sản phẩm", "list": ["Đá xây dựng 0x4, 1x2, 2x4", "Đá mi sàng", "Phục vụ thi công hạ tầng, bê tông"]},
+        {"title": "Vận hành", "list": ["Máy nghiền chuyên trị đá Bazan cứng", "Cấp liệu – nghiền – sàng nối tiếp nhịp nhàng", "Mặt bằng thoáng, dễ bảo dưỡng"]}
+      ],
+      "bar_title": "Bài toán cần giải:",
+      "bar_text": "Nghiền đá Bazan cứng (1.300–1.450 kg/cm²) kích thước lớn tới 700 mm với công suất 350 TPH, bảo đảm đá thành phẩm đều hạt và giữ chi phí vận hành ở mức thấp nhất."
+    },
+    {"type": "smart", "section": 3, "layout": "split", "image_side": "left"},
+    {"type": "smart", "section": 4, "layout": "split"},
+    {
+      "type": "products",
+      "title": "Thành phẩm đầu ra",
+      "items": [
+        {"name": "Đá 0x4", "size": "0–40 mm", "image": "assets/img/aggregates/base-b-0-40.webp"},
+        {"name": "Đá mi sàng", "size": "0–5 mm", "image": "assets/img/aggregates/da-mi-0-5.webp"},
+        {"name": "Đá 1x2", "size": "10–20 mm", "image": "assets/img/aggregates/da-10-20.webp"},
+        {"name": "Đá 2x4", "size": "20–40 mm", "image": "assets/img/aggregates/da-20-40.webp"}
+      ],
+      "note": "Đá xây dựng thương phẩm và đá mi phục vụ thi công hạ tầng, bê tông quanh Biên Hòa."
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {"icon": "speed", "label": "Công suất thiết kế", "value": "350", "unit": "Tấn/giờ"},
+        {"icon": "stone", "label": "Kích thước đá đầu vào", "value": "≤ 700", "unit": "mm"},
+        {"icon": "box", "label": "Sản lượng ước tính", "value": "2.800–3.500", "unit": "Tấn/ngày (8–10 giờ)"},
+        {"icon": "calendar", "label": "Thời gian triển khai", "value": "05/2023", "unit": "Đã bàn giao"}
+      ],
+      "checks": [
+        "Đá Bazan UCS 1.300–1.450 kg/cm²",
+        "Tiếp nhận trực tiếp đá nguyên khai",
+        "Giảm hồi lưu nghiền lại",
+        "Nghiệm thu chạy tải ổn định"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-3.jpg", "alt": "Toàn cảnh trạm nghiền đá 350TPH Biên Hòa từ trên cao"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-5.jpg", "alt": "Máy nghiền VSI và băng tải tại trạm Biên Hòa"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-4.jpg", "alt": "Cụm phễu cấp liệu, sàng và băng tải tại trạm Biên Hòa"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-2.jpg", "alt": "Cẩu hạ thiết bị trong quá trình lắp đặt"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/content-1.jpg", "alt": "Mặt bằng mỏ đá khi bắt đầu lắp đặt"}
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 6,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá trạm nghiền đá Bazan.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {"icon": "phone", "label": "Hotline", "value": "0912 712 772", "href": "tel:0912712772", "main": true},
+          {"icon": "chat", "label": "Chat Zalo", "value": "0912 712 772", "href": "https://zalo.me/0912712772"},
+          {"icon": "quote", "label": "Nhận báo giá", "value": "Gửi yêu cầu", "href": "/lien-he/#contactForm"},
+          {"icon": "globe", "label": "Website", "value": "thegioimaynghienda.com", "href": "https://thegioimaynghienda.com/"}
+        ]
+      }
+    }
+  ]
+}
