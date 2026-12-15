@@ -139,6 +139,8 @@
   - [Máy tuyển từ khô được sử dụng phổ biến trong VLXD](https://thegioimaynghienda.com/may-tuyen-tu-kho-duoc-su-dung-pho-bien-trong-vlxd/): Máy tuyển từ có tính thông dụng cao, thường được để tách các vật liệu có từ tính như sắt. Có máy tuyển từ ướt và máy tuyển từ khô
   - [Máy tách từ ướt trong ngành khai thác khoáng sản](https://thegioimaynghienda.com/may-tach-tu-uot-trong-nganh-khai-thac-khoang-san/): Máy tách từ còn được gọi bằng nhiều tên khác nhau là máy tuyển từ, máy tuyển sắt, máy tách sắt, máy khử từ, máy phân từ, ...
 - [Phụ tùng SKF](https://thegioimaynghienda.com/san-pham/phu-tung-skf/): Vòng bi SKF chính hãng cho máy nghiền, sàng rung: bạc đạn cầu rãnh sâu, đũa côn, tang trống và gối đỡ SNL, SY.
+  - [Bạc đạn đũa côn SKF 302xx, 322xx: cấu tạo, thông số và cách chọn](https://thegioimaynghienda.com/bac-dan-dua-con-skf/): Bạc đạn đũa côn SKF 302xx và 322xx: cấu tạo, bảng kích thước 30204–32208, cách đọc mã 30205 J2/Q, cách chọn và lưu ý khi lắp đặt, thay thế.
+  - [Bạc đạn cầu rãnh sâu SKF: cấu tạo, mã 60, 62, 63 và cách chọn](https://thegioimaynghienda.com/bac-dan-cau-ranh-sau-skf/): Bạc đạn cầu rãnh sâu SKF 60xx, 62xx, 63xx: cấu tạo, bảng kích thước, cách đọc mã 6205-2RSH/C3 và cách chọn cho motor, băng tải, bơm, quạt trạm nghiền.
 
 ## Giải pháp – dây chuyền
 
