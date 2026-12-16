@@ -42,7 +42,7 @@ import project as project_mod  # tools/project.py - bài dự án theo khung (da
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "html"  # deployable website (Cloudflare serves this folder)
 BASE = "https://thegioimaynghienda.com"
-CSS_VER = "20261123a"
+CSS_VER = "20261216a"
 JS_VER = "20261121a"
 PER_PAGE = 9  # 3 full rows of 3 on desktop; a leftover card on 2-column screens goes wide
 
@@ -1761,6 +1761,18 @@ def write_redirects(rows, routes, extra=None):
     print(f"_redirects: {len(lines)} rules")
 
 
+def gsource_html() -> str:
+    """Nút 'nguồn ưu tiên' của Google (Preferred Sources) ở cuối bài."""
+    g = ('<svg class="gsource__g" viewBox="0 0 48 48" aria-hidden="true">'
+         '<path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.2l7.9 6.2C12.4 13.7 17.7 9.5 24 9.5z"/>'
+         '<path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.1z"/>'
+         '<path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.2C.9 16.5 0 20.1 0 24s.9 7.5 2.6 10.8l7.9-6.2z"/>'
+         '<path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.2-13.5-10l-7.9 6.2C6.6 42.6 14.6 48 24 48z"/></svg>')
+    return (f'<div class="gsource"><a class="gsource__btn" href="https://www.google.com/preferences/source?q=thegioimaynghienda.com" '
+            f'target="_blank" rel="noopener">{g}<span>Ưu tiên Thế Giới Máy Nghiền Đá trên Google</span></a>'
+            f'<p class="gsource__note">Bài viết của chúng tôi sẽ hiện trước trong mục Tin hàng đầu khi bạn tìm trên Google.</p></div>')
+
+
 def generate_article(path, post, model, by_section, routes):
     from_dir = page_dir(path)
     image_map = model["image_map"]
@@ -1826,6 +1838,7 @@ def generate_article(path, post, model, by_section, routes):
             <div><b>Cần báo giá thiết bị hoặc cấu hình dây chuyền?</b><span>Gửi vật liệu, công suất và sản phẩm đầu ra để được tư vấn.</span></div>
             <a class="button button--primary" href="{esc(rel_url(from_dir, '/bao-gia/'))}">Nhận báo giá</a>
           </div>
+          {gsource_html()}
         </article>
         {sidebar(from_dir, sec_key)}
       </div>
@@ -1841,7 +1854,8 @@ def generate_article(path, post, model, by_section, routes):
             crumbs_html=crumbs(cr, from_dir),
             rel=lambda pth: rel_url(from_dir, "/" + pth.lstrip("/")),
             to_page=lambda h: cms_body(h, from_dir),
-            image_size=lambda pth: image_size(pth.lstrip("/"))) + "\n" + related_html + "\n" + cta_band(from_dir)
+            image_size=lambda pth: image_size(pth.lstrip("/"))) + \
+            f'\n    <div class="container gsource-wrap">{gsource_html()}</div>' + "\n" + related_html + "\n" + cta_band(from_dir)
 
     desc = seo_description(post["description"], f"{post['title']} – tư vấn kỹ thuật và báo giá từ Thanh Long JSC.")
     dt = post["dt"]
