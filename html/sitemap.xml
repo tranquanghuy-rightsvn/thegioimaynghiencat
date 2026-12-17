@@ -7,7 +7,7 @@
   <url><loc>https://thegioimaynghienda.com/lien-he/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/san-pham/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/category/video/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://thegioimaynghienda.com/nhan-bao-gia/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegioimaynghienda.com/nhan-bao-gia/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/10x16/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/1x2/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/350-tan-gio/</loc><lastmod>2022-05-12</lastmod><priority>0.7</priority></url>
@@ -187,7 +187,7 @@
   <url><loc>https://thegioimaynghienda.com/tag/dap-ham/</loc><lastmod>2022-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/dat-set/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-cat-nhan-tao-tai-viet-nam/</loc><lastmod>2022-02-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-cat-nhan-tao/</loc><lastmod>2022-02-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-cat-nhan-tao/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-cong-nghe-tuyen/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-khai-thac-quang-sat/</loc><lastmod>2021-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-may-nghien-cat-nhan-tao-day-chuyen-may-nghien-cat-nhan-tao/</loc><lastmod>2023-02-18</lastmod><priority>0.7</priority></url>
@@ -206,7 +206,7 @@
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-cat-di-dong/</loc><lastmod>2022-04-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-cat/</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-da-2/</loc><lastmod>2024-11-29</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-da-350/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-da-350/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-da-cap-phoi/</loc><lastmod>2022-05-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-da-day-chuyen-nghien-da/</loc><lastmod>2023-02-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/day-chuyen-nghien-da-di-dong/</loc><lastmod>2022-04-28</lastmod><priority>0.7</priority></url>
@@ -368,7 +368,7 @@
   <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-cu/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-di-dong-mini/</loc><lastmod>2022-04-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-di-dong/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-granite/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-granite/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-ham/</loc><lastmod>2024-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-hoc/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://thegioimaynghienda.com/tag/may-nghien-da-mi-bui/</loc><lastmod>2022-10-21</lastmod><priority>0.7</priority></url>
@@ -811,9 +811,10 @@
   <url><loc>https://thegioimaynghienda.com/du-an-cao-toc-trung-luong-my-thuan/</loc><lastmod>2022-10-19</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/du-an-cau-phuoc-an/</loc><lastmod>2022-01-12</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-cong-suat-350tph-da-granite/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-xay-dung-cong-suat-1000tph-tai-ninh-thuan/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://thegioimaynghienda.com/du-an/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thegioimaynghienda.com/du-an/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/gia-cat-nhan-tao-tai-mien-bac/</loc><lastmod>2023-02-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/gia-cat-xay-dung-dang-tang-ly-do-tai-sao/</loc><lastmod>2024-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://thegioimaynghienda.com/gia-cat-xay-dung-tai-hue-giai-phap-nao-ben-vung/</loc><lastmod>2024-12-30</lastmod><priority>0.8</priority></url>

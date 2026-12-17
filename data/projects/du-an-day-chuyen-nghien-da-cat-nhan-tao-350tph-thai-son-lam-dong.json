@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-5.jpg",
+    "title_lines": [
+      "Dây chuyền đá & cát nhân tạo 350TPH",
+      "tại Thái Sơn – Lâm Đồng"
+    ]
+  },
+  "blocks": [
+    {"type": "smart", "part": "intro"},
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-1.jpg",
+      "image_alt": "Lắp dựng khung thép dây chuyền 350TPH tại mỏ Thái Sơn Lâm Đồng",
+      "badge": "Mặt bằng khi bắt đầu lắp đặt",
+      "items": [
+        {"title": "Thực tế tại mỏ", "list": [
+          "Mỏ đá của Thái Sơn tại Lâm Đồng, khai thác đá Granite tự nhiên",
+          "UCS 1.600–1.950 kg/cm², đá cực cứng, mài mòn cao",
+          "Đá nổ mìn nguyên khai, cục lớn nhất tới 700 mm"]},
+        {"title": "Nhu cầu", "list": [
+          "Dây chuyền đồng bộ 350 tấn/giờ, vừa ra đá xây dựng vừa nghiền cát nhân tạo",
+          "Cốt liệu sạch, hạt đều cho trạm trộn bê tông, đường giao thông tại Lâm Đồng",
+          "Chạy bền trên đá cứng, hạn chế dừng trạm thay phụ tùng"]},
+        {"title": "Mục tiêu dự án", "list": [
+          "Giữ ổn định công suất thực tế 350 TPH",
+          "Ra đủ 5 nhóm thành phẩm: Đá 0x4, 1x2, 2x4, Mi sàng, Cát nghiền",
+          "Kéo dài tuổi thọ vật tư hao mòn, tiết kiệm điện trên mỗi tấn"]}
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {"title": "Nguyên liệu", "list": ["Đá Granite", "UCS 1.600–1.950 kg/cm²", "Đá nguyên khai, tối đa 700 mm"]},
+        {"title": "Công suất", "list": ["Thiết kế 350 TPH", "2.800–3.500 tấn/ngày khi chạy 8–10 giờ", "Cân tải nghiền thô – trung – cát – sàng"]},
+        {"title": "Sản phẩm", "list": ["Đá 0x4, 1x2, 2x4", "Mi sàng", "Cát nghiền (cát nhân tạo)"]},
+        {"title": "Vận hành", "list": ["Máy nghiền chuyên trị đá siêu cứng", "Kiểm soát hạt thoi dẹt và mô-đun cát", "Mặt bằng dễ kiểm tra, bảo dưỡng"]}
+      ],
+      "bar_title": "Bài toán cần giải:",
+      "bar_text": "Xử lý đá Granite nguyên khai tới 700 mm với độ cứng 1.600–1.950 kg/cm², vừa sản xuất đá xây dựng vừa làm cát nhân tạo với tổng công suất 350 TPH mà vẫn giữ chi phí chạy máy ở mức tối ưu."
+    },
+    {"type": "smart", "section": 3, "layout": "split", "image_side": "left"},
+    {"type": "smart", "section": 4, "layout": "split"},
+    {"type": "smart", "section": 5, "layout": "split", "image_side": "left"},
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {"icon": "speed", "label": "Công suất thiết kế", "value": "350", "unit": "Tấn/giờ"},
+        {"icon": "stone", "label": "Kích thước đá đầu vào", "value": "≤ 700", "unit": "mm"},
+        {"icon": "box", "label": "Sản lượng ước tính", "value": "2.800–3.500", "unit": "Tấn/ngày (8–10 giờ)"},
+        {"icon": "calendar", "label": "Thời gian triển khai", "value": "05/2024", "unit": "Đã bàn giao"}
+      ],
+      "checks": [
+        "Đá Granite UCS 1.600–1.950 kg/cm²",
+        "5 loại thành phẩm gồm cát nghiền",
+        "Hạn chế đá quay vòng nghiền lại",
+        "Nghiệm thu chạy tải ổn định"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-2.jpg", "alt": "Toàn cảnh dây chuyền 350TPH Thái Sơn Lâm Đồng đang vận hành"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-5.jpg", "alt": "Bãi thành phẩm và cụm băng tải tại dây chuyền Thái Sơn"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-3.jpg", "alt": "Bố trí dây chuyền nhìn từ trên cao"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-4.jpg", "alt": "Phòng điều khiển trung tâm của dây chuyền"},
+        {"src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/content-1.jpg", "alt": "Lắp dựng khung thép tại mặt bằng mỏ"}
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 7,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá dây chuyền nghiền đá & cát nhân tạo.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {"icon": "phone", "label": "Hotline", "value": "0912 712 772", "href": "tel:0912712772", "main": true},
+          {"icon": "chat", "label": "Chat Zalo", "value": "0912 712 772", "href": "https://zalo.me/0912712772"},
+          {"icon": "quote", "label": "Nhận báo giá", "value": "Gửi yêu cầu", "href": "/lien-he/#contactForm"},
+          {"icon": "globe", "label": "Website", "value": "thegioimaynghienda.com", "href": "https://thegioimaynghienda.com/"}
+        ]
+      }
+    }
+  ]
+}
