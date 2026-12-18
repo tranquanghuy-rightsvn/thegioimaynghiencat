@@ -1,0 +1,206 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-5.jpg",
+    "title_lines": [
+      "Dây chuyền đá & cát nhân tạo 400TPH",
+      "tại Kiên Giang"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "smart",
+      "part": "intro"
+    },
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-1.jpg",
+      "image_alt": "Cụm sàng và băng tải dây chuyền 400TPH tại Kiên Giang",
+      "badge": "Mặt bằng dự án Kiên Giang",
+      "items": [
+        {
+          "title": "Hiện trạng",
+          "list": [
+            "Kiên Giang, nguồn nguyên liệu khai thác là đá Granite",
+            "UCS 1.300–1.450 kg/cm², nhóm đá cứng, mài mòn cao",
+            "Đá nguyên khai, kích thước tối đa 700 mm"
+          ]
+        },
+        {
+          "title": "Nhu cầu",
+          "list": [
+            "Sản xuất đồng thời đá xây dựng tiêu chuẩn và cát nhân tạo công suất lớn",
+            "Cốt liệu cho bê tông thương phẩm, bê tông nhựa nóng, nền móng hạ tầng",
+            "Giảm phụ thuộc cát tự nhiên đang khan hiếm tại Tây Nam Bộ"
+          ]
+        },
+        {
+          "title": "Mục tiêu dự án",
+          "list": [
+            "Đạt công suất thiết kế 400 TPH, vận hành ổn định",
+            "5 nhóm thành phẩm: đá xây dựng, mi sàng và cát nghiền",
+            "Tối ưu chi phí vật tư mài mòn và điện năng trên mỗi tấn"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {
+          "title": "Nguyên liệu",
+          "list": [
+            "Đá Granite",
+            "UCS 1.300–1.450 kg/cm²",
+            "Đá nguyên khai, tối đa 700 mm"
+          ]
+        },
+        {
+          "title": "Công suất",
+          "list": [
+            "Thiết kế 400 TPH",
+            "3.200–4.000 tấn/ngày khi chạy 8–10 giờ",
+            "Cân tải nghiền thô – trung – cát – sàng"
+          ]
+        },
+        {
+          "title": "Sản phẩm",
+          "list": [
+            "Đá 0x4, 1x2, 2x4",
+            "Mi sàng",
+            "Cát nghiền (cát nhân tạo)"
+          ]
+        },
+        {
+          "title": "Vận hành",
+          "list": [
+            "Tối ưu tuổi thọ phụ tùng mài mòn",
+            "Kiểm soát hạt thoi dẹt và mô-đun cát",
+            "Mặt bằng dễ vận hành, bảo trì"
+          ]
+        }
+      ],
+      "bar_title": "Bài toán đặt ra:",
+      "bar_text": "Xử lý đá Granite nguyên khai độ cứng cao (UCS 1.300–1.450 kg/cm²) kích thước đến 700 mm, đồng thời tích hợp sản xuất cả đá xây dựng lẫn cát nhân tạo đạt tổng công suất 400 TPH với chi phí vận hành tối ưu."
+    },
+    {
+      "type": "smart",
+      "section": 3,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "smart",
+      "section": 4,
+      "layout": "split"
+    },
+    {
+      "type": "smart",
+      "section": 5,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {
+          "icon": "speed",
+          "label": "Công suất thiết kế",
+          "value": "400",
+          "unit": "Tấn/giờ"
+        },
+        {
+          "icon": "stone",
+          "label": "Kích thước đá đầu vào",
+          "value": "≤ 700",
+          "unit": "mm"
+        },
+        {
+          "icon": "box",
+          "label": "Năng lực xử lý lý thuyết",
+          "value": "3.200–4.000",
+          "unit": "Tấn/ngày (8–10 giờ)"
+        },
+        {
+          "icon": "calendar",
+          "label": "Thời gian triển khai",
+          "value": "05/2025",
+          "unit": "Tây Nam Bộ"
+        }
+      ],
+      "checks": [
+        "Đá Granite UCS 1.300–1.450 kg/cm²",
+        "5 loại thành phẩm gồm cát nghiền",
+        "Kiểm soát dòng tải tuần hoàn",
+        "Cát nghiền đạt cấp phối bê tông, vữa"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-5.jpg",
+          "alt": "Toàn cảnh dây chuyền 400TPH Kiên Giang nhìn từ trên cao"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-6.jpg",
+          "alt": "Cụm máy nghiền hàm sơ cấp của dây chuyền"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-3.jpg",
+          "alt": "Cẩu lắp cụm máy nghiền côn tại công trường"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-4.jpg",
+          "alt": "Cụm máy nghiền thứ cấp và nghiền cát"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-2.jpg",
+          "alt": "Bố trí dây chuyền nhìn từ trên cao"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/content-1.jpg",
+          "alt": "Cụm sàng và băng tải tại mặt bằng dự án"
+        }
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 7,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá dây chuyền nghiền đá & cát nhân tạo.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {
+            "icon": "phone",
+            "label": "Hotline",
+            "value": "0912 712 772",
+            "href": "tel:0912712772",
+            "main": true
+          },
+          {
+            "icon": "chat",
+            "label": "Chat Zalo",
+            "value": "0912 712 772",
+            "href": "https://zalo.me/0912712772"
+          },
+          {
+            "icon": "quote",
+            "label": "Nhận báo giá",
+            "value": "Gửi yêu cầu",
+            "href": "/lien-he/#contactForm"
+          },
+          {
+            "icon": "globe",
+            "label": "Website",
+            "value": "thegioimaynghienda.com",
+            "href": "https://thegioimaynghienda.com/"
+          }
+        ]
+      }
+    }
+  ]
+}

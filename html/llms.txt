@@ -139,6 +139,8 @@
   - [Máy tuyển từ khô được sử dụng phổ biến trong VLXD](https://thegioimaynghienda.com/may-tuyen-tu-kho-duoc-su-dung-pho-bien-trong-vlxd/): Máy tuyển từ có tính thông dụng cao, thường được để tách các vật liệu có từ tính như sắt. Có máy tuyển từ ướt và máy tuyển từ khô
   - [Máy tách từ ướt trong ngành khai thác khoáng sản](https://thegioimaynghienda.com/may-tach-tu-uot-trong-nganh-khai-thac-khoang-san/): Máy tách từ còn được gọi bằng nhiều tên khác nhau là máy tuyển từ, máy tuyển sắt, máy tách sắt, máy khử từ, máy phân từ, ...
 - [Phụ tùng SKF](https://thegioimaynghienda.com/san-pham/phu-tung-skf/): Vòng bi SKF chính hãng cho máy nghiền, sàng rung: bạc đạn cầu rãnh sâu, đũa côn, tang trống và gối đỡ SNL, SY.
+  - [Bạc đạn tang trống SKF 222xx, 223xx: cấu tạo, thông số và cách chọn](https://thegioimaynghienda.com/bac-dan-tang-trong-skf/): Bạc đạn tang trống SKF 222xx và 223xx: cấu tạo, bảng kích thước 22208–22312, cách đọc mã 22212 E/C3, cách chọn và lưu ý khi lắp đặt, thay thế.
+  - [Gối đỡ vòng bi SKF SNL, SY: cấu tạo, phân loại và cách chọn](https://thegioimaynghienda.com/goi-do-vong-bi-skf/): Gối đỡ vòng bi SKF SNL và SY: cấu tạo, bảng so sánh gối chẻ đôi và thân liền, cách đọc mã SNL 212, SY 50 TF, cách chọn và lắp đặt, bôi trơn.
   - [Bạc đạn đũa côn SKF 302xx, 322xx: cấu tạo, thông số và cách chọn](https://thegioimaynghienda.com/bac-dan-dua-con-skf/): Bạc đạn đũa côn SKF 302xx và 322xx: cấu tạo, bảng kích thước 30204–32208, cách đọc mã 30205 J2/Q, cách chọn và lưu ý khi lắp đặt, thay thế.
   - [Bạc đạn cầu rãnh sâu SKF: cấu tạo, mã 60, 62, 63 và cách chọn](https://thegioimaynghienda.com/bac-dan-cau-ranh-sau-skf/): Bạc đạn cầu rãnh sâu SKF 60xx, 62xx, 63xx: cấu tạo, bảng kích thước, cách đọc mã 6205-2RSH/C3 và cách chọn cho motor, băng tải, bơm, quạt trạm nghiền.
 
@@ -209,6 +211,7 @@
 ## Dự án
 
 - [Dự án](https://thegioimaynghienda.com/du-an/): Trạm nghiền đá, dây chuyền cát nhân tạo và trạm tuyển quặng Thanh Long JSC đã cung cấp, lắp đặt, chạy thử và bàn giao cho khách hàng.
+  - [Dự án dây chuyền nghiền đá và cát nhân tạo 400TPH tại Kiên Giang](https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/): Dây chuyền đá xây dựng và cát nhân tạo 400TPH tại Kiên Giang: đá Granite UCS 1.300–1.450 kg/cm², đá vào tới 700 mm, ra 5 loại thành phẩm, Thanh Long JSC triển khai 05/2025.
   - [Dự án dây chuyền nghiền đá và cát nhân tạo 350TPH tại Thái Sơn – Lâm Đồng](https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/): Dây chuyền đá xây dựng và cát nhân tạo 350TPH tại Thái Sơn – Lâm Đồng: đá Granite UCS 1.600–1.950 kg/cm², ra 5 loại thành phẩm, Thanh Long JSC bàn giao từ 05/2024.
   - [Dự án dây chuyền nghiền đá Bazan 350TPH tại Biên Hòa](https://thegioimaynghienda.com/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/): Dự án dây chuyền nghiền đá Bazan 350TPH tại Biên Hòa: nghiền đá nguyên khai tới 700 mm, UCS 1.300–1.450 kg/cm², Thanh Long JSC lắp đặt và bàn giao từ 05/2023.
   - [Trạm nghiền cát nhân tạo 150 TPH cho trạm trộn Asphalt tại Kiên Giang](https://thegioimaynghienda.com/tram-nghien-cat-nhan-tao-150-tph-kien-giang/): Dự án trạm nghiền cát nhân tạo 150 TPH tại Kiên Giang: nghiền đá Granite 0–40 mm thành 100% cát cho trạm trộn Asphalt, Thanh Long JSC lắp đặt và bàn giao.

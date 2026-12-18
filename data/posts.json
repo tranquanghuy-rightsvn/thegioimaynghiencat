@@ -1,5 +1,45 @@
 [
   {
+    "slug": "bac-dan-tang-trong-skf",
+    "title": "Bạc đạn tang trống SKF 222xx, 223xx: cấu tạo, thông số và cách chọn",
+    "description": "Bạc đạn tang trống SKF 222xx và 223xx: cấu tạo, bảng kích thước 22208–22312, cách đọc mã 22212 E/C3, cách chọn và lưu ý khi lắp đặt, thay thế.",
+    "section": "tb-sang-phu-tung",
+    "date": "2026-12-18T09:20:01+00:00",
+    "modified": "2026-12-18T09:20:01+00:00",
+    "thumb": "assets/img/cms/bac-dan-tang-trong-skf/cover-1797579100000.jpg",
+    "tags": [],
+    "legacy_categories": [],
+    "smart": true
+  },
+  {
+    "slug": "goi-do-vong-bi-skf",
+    "title": "Gối đỡ vòng bi SKF SNL, SY: cấu tạo, phân loại và cách chọn",
+    "description": "Gối đỡ vòng bi SKF SNL và SY: cấu tạo, bảng so sánh gối chẻ đôi và thân liền, cách đọc mã SNL 212, SY 50 TF, cách chọn và lắp đặt, bôi trơn.",
+    "section": "tb-sang-phu-tung",
+    "date": "2026-12-18T09:20:00+00:00",
+    "modified": "2026-12-18T09:20:00+00:00",
+    "thumb": "assets/img/cms/goi-do-vong-bi-skf/cover-1797579100001.jpg",
+    "tags": [],
+    "legacy_categories": [],
+    "smart": true
+  },
+  {
+    "slug": "du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang",
+    "title": "Dự án dây chuyền nghiền đá và cát nhân tạo 400TPH tại Kiên Giang",
+    "description": "Dây chuyền đá xây dựng và cát nhân tạo 400TPH tại Kiên Giang: đá Granite UCS 1.300–1.450 kg/cm², đá vào tới 700 mm, ra 5 loại thành phẩm, Thanh Long JSC triển khai 05/2025.",
+    "section": "du-an",
+    "date": "2026-12-18T09:15:00+00:00",
+    "modified": "2026-12-18T09:15:00+00:00",
+    "thumb": "assets/img/cms/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/cover-1797579000000.jpg",
+    "tags": [
+      "tram-nghien-cat-400",
+      "day-chuyen-cat-nhan-tao",
+      "may-nghien-da-granite"
+    ],
+    "legacy_categories": [],
+    "smart": true
+  },
+  {
     "slug": "du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong",
     "title": "Dự án dây chuyền nghiền đá và cát nhân tạo 350TPH tại Thái Sơn – Lâm Đồng",
     "description": "Dây chuyền đá xây dựng và cát nhân tạo 350TPH tại Thái Sơn – Lâm Đồng: đá Granite UCS 1.600–1.950 kg/cm², ra 5 loại thành phẩm, Thanh Long JSC bàn giao từ 05/2024.",
