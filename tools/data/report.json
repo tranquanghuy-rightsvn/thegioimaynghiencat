@@ -1,6 +1,6 @@
 {
   "kept": 1061,
-  "generated_routes": 1134,
+  "generated_routes": 1136,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
@@ -23,6 +23,7 @@
     "/nhan-bao-gia/page/27/",
     "/nhan-bao-gia/page/28/",
     "/nhan-bao-gia/page/29/",
+    "/nhan-bao-gia/page/30/",
     "/sang-rung-phan-loai-trong-day-chuyen-nghien-da/",
     "/tag/bao-gia-may-nghien-cat/page/6/",
     "/tag/cat-nghien/page/6/",
@@ -38,8 +39,9 @@
     "/tag/may-vo-da/page/3/",
     "/top-5-nha-san-xuat-may-nghien-da-trung-quoc-dang-tham-khao/",
     "/tram-nghien-cat-nhan-tao-150-tph-kien-giang/",
+    "/tram-nghien-da-cong-suat-lon-350-1000-tph-giai-phap-cau-hinh-bao-gia-toi-uu-van-hanh/",
     "/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/"
   ],
-  "primary_posts": 261,
+  "primary_posts": 262,
   "tags": 708
 }
