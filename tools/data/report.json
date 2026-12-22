@@ -1,6 +1,6 @@
 {
   "kept": 1061,
-  "generated_routes": 1136,
+  "generated_routes": 1137,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
@@ -24,6 +24,7 @@
     "/nhan-bao-gia/page/28/",
     "/nhan-bao-gia/page/29/",
     "/nhan-bao-gia/page/30/",
+    "/phot-chan-dau-skf/",
     "/sang-rung-phan-loai-trong-day-chuyen-nghien-da/",
     "/tag/bao-gia-may-nghien-cat/page/6/",
     "/tag/cat-nghien/page/6/",
@@ -42,6 +43,6 @@
     "/tram-nghien-da-cong-suat-lon-350-1000-tph-giai-phap-cau-hinh-bao-gia-toi-uu-van-hanh/",
     "/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/"
   ],
-  "primary_posts": 262,
+  "primary_posts": 263,
   "tags": 708
 }
