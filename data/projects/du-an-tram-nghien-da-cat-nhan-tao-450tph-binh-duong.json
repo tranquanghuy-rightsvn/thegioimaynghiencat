@@ -1,0 +1,207 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-4.jpg",
+    "title_lines": [
+      "Trạm nghiền đá & cát nhân tạo 450TPH",
+      "tại Bình Dương"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "smart",
+      "part": "intro"
+    },
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-1.jpg",
+      "image_alt": "Mặt bằng mỏ đá Granite tại Bình Dương trước khi lắp đặt trạm nghiền 450TPH",
+      "badge": "Mỏ đá Granite tại Bình Dương",
+      "items": [
+        {
+          "title": "Thực tế tại mỏ",
+          "list": [
+            "Mỏ đá tại Bình Dương, nguyên liệu là đá Granite tự nhiên",
+            "UCS 1.300–1.450 kg/cm², nhóm đá cứng, mài mòn cao",
+            "Đá nổ mìn nguyên khai, cục lớn nhất tới 700 mm"
+          ]
+        },
+        {
+          "title": "Nhu cầu",
+          "list": [
+            "Đá xây dựng và cát nghiền cho đường, cầu vượt, khu công nghiệp",
+            "Cấp hàng liên tục 450 tấn/giờ, không đứt nguồn cung",
+            "Vật liệu đều cỡ hạt, sạch tạp chất, đạt nghiệm thu dự án công"
+          ]
+        },
+        {
+          "title": "Mục tiêu đặt ra",
+          "list": [
+            "Duy trì ổn định công suất thực tế 450 TPH",
+            "5 nhóm thành phẩm: đá 0x4, 1x2, 2x4, mi sàng, cát nghiền",
+            "Tiết kiệm điện, kéo dài tuổi thọ vật tư hao mòn"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {
+          "title": "Nguyên liệu",
+          "list": [
+            "Đá Granite",
+            "UCS 1.300–1.450 kg/cm²",
+            "Đá nguyên khai, tối đa 700 mm"
+          ]
+        },
+        {
+          "title": "Công suất",
+          "list": [
+            "Thiết kế 450 TPH",
+            "3.600–4.500 tấn/ngày khi chạy 8–10 giờ",
+            "Chia tải nghiền thô – trung – cát – sàng"
+          ]
+        },
+        {
+          "title": "Sản phẩm",
+          "list": [
+            "Đá 0x4, 1x2, 2x4",
+            "Mi sàng",
+            "Cát nghiền (cát nhân tạo)"
+          ]
+        },
+        {
+          "title": "Vận hành",
+          "list": [
+            "Thiết bị chuyên trị đá Granite cứng",
+            "Kiểm soát hạt thoi dẹt và mô-đun cát",
+            "Mặt bằng thoáng, dễ bảo dưỡng"
+          ]
+        }
+      ],
+      "bar_title": "Bài toán cần giải:",
+      "bar_text": "Nghiền đá Granite cứng (1.300–1.450 kg/cm²) kích thước lớn tới 700 mm với công suất 450 TPH, vừa cung cấp đều 5 loại đá xây dựng và cát nhân tạo đạt chuẩn cho các dự án công, vừa giữ chi phí vận hành ở mức thấp nhất."
+    },
+    {
+      "type": "smart",
+      "section": 3,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "smart",
+      "section": 4,
+      "layout": "split",
+      "image": {
+        "src": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-3.jpg",
+        "alt": "Lắp đặt các cụm máy nghiền, sàng rung và phễu trạm nghiền 450TPH Bình Dương",
+        "caption": "Lắp đặt cụm máy nghiền, sàng rung và phễu"
+      }
+    },
+    {
+      "type": "smart",
+      "section": 5,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {
+          "icon": "speed",
+          "label": "Công suất thiết kế",
+          "value": "450",
+          "unit": "Tấn/giờ"
+        },
+        {
+          "icon": "stone",
+          "label": "Kích thước đá đầu vào",
+          "value": "≤ 700",
+          "unit": "mm"
+        },
+        {
+          "icon": "box",
+          "label": "Sản lượng thực tế ước tính",
+          "value": "3.600–4.500",
+          "unit": "Tấn/ngày (8–10 giờ)"
+        },
+        {
+          "icon": "calendar",
+          "label": "Thời gian triển khai",
+          "value": "05/2025",
+          "unit": "Bình Dương"
+        }
+      ],
+      "checks": [
+        "Đá Granite UCS 1.300–1.450 kg/cm²",
+        "5 loại thành phẩm gồm cát nghiền",
+        "Hạn chế đá hồi lưu nghiền lại",
+        "Cát nghiền sạch, đạt chuẩn bê tông, vữa"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-4.jpg",
+          "alt": "Cẩu lắp cụm máy nghiền và băng tải tại mỏ"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-3.jpg",
+          "alt": "Lắp đặt cụm máy nghiền, sàng rung và phễu"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-2.jpg",
+          "alt": "Băng tải và con lăn tập kết tại công trường"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-1.jpg",
+          "alt": "Mặt bằng mỏ đá Granite tại Bình Dương"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/content-5.jpg",
+          "alt": "Phối cảnh 3D dây chuyền nghiền đá và cát nhân tạo 450TPH"
+        }
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 7,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá trạm nghiền đá & cát nhân tạo.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {
+            "icon": "phone",
+            "label": "Hotline",
+            "value": "0912 712 772",
+            "href": "tel:0912712772",
+            "main": true
+          },
+          {
+            "icon": "chat",
+            "label": "Chat Zalo",
+            "value": "0912 712 772",
+            "href": "https://zalo.me/0912712772"
+          },
+          {
+            "icon": "quote",
+            "label": "Nhận báo giá",
+            "value": "Gửi yêu cầu",
+            "href": "/lien-he/#contactForm"
+          },
+          {
+            "icon": "globe",
+            "label": "Website",
+            "value": "thegioimaynghienda.com",
+            "href": "https://thegioimaynghienda.com/"
+          }
+        ]
+      }
+    }
+  ]
+}
