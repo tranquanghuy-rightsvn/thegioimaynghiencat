@@ -1,0 +1,195 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-day-chuyen-nghien-da-500tph-ca-na/content-3.jpg",
+    "title_lines": [
+      "Dây chuyền nghiền đá 500TPH",
+      "tại Cà Ná"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "smart",
+      "part": "intro"
+    },
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-day-chuyen-nghien-da-500tph-ca-na/content-1.jpg",
+      "image_alt": "Mặt bằng tại Cà Ná trước khi lắp đặt dây chuyền nghiền đá 500TPH",
+      "badge": "Mặt bằng trước khi lắp đặt",
+      "items": [
+        {
+          "title": "Thực tế tại dự án",
+          "list": [
+            "Địa điểm: Cà Ná",
+            "Khách hàng / dự án: Tập đoàn Vingroup",
+            "Đá nguyên khai, kích thước tối đa 900 mm"
+          ]
+        },
+        {
+          "title": "Nhu cầu của chủ đầu tư",
+          "list": [
+            "Sản xuất liên tục 500 tấn/giờ, kịp tiến độ thi công",
+            "Lấy đúng cấp phối Dmax 25 mm ngay sau sàng 1, ra đủ đá xây dựng và đá mi",
+            "Máy chạy ổn định, hạn chế dừng trạm sửa chữa"
+          ]
+        },
+        {
+          "title": "Mục tiêu đặt ra",
+          "list": [
+            "Duy trì ổn định công suất thiết kế 500 TPH",
+            "5 nhóm thành phẩm: cấp phối Dmax 25 mm, đá 1x2, 2x4, mi sàng, mi bụi",
+            "Tối ưu chi phí điện, vật tư hao mòn và nhân công"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {
+          "title": "Nguyên liệu",
+          "list": [
+            "Đá nguyên khai",
+            "Kích thước đầu vào tối đa 900 mm"
+          ]
+        },
+        {
+          "title": "Công suất",
+          "list": [
+            "Thiết kế 500 TPH",
+            "4.000–5.000 tấn/ngày khi chạy 8–10 giờ",
+            "Cân đối tải giữa các cụm nghiền và sàng"
+          ]
+        },
+        {
+          "title": "Sản phẩm",
+          "list": [
+            "Cấp phối Dmax 25 mm (sau sàng 1)",
+            "Đá 1x2, đá 2x4",
+            "Mi sàng, mi bụi"
+          ]
+        },
+        {
+          "title": "Vận hành",
+          "list": [
+            "Xử lý gọn đá tới 900 mm từ đầu vào",
+            "Hạt tròn đều, sạch tạp chất",
+            "Mặt bằng thuận tiện kiểm tra, bảo dưỡng"
+          ]
+        }
+      ],
+      "bar_title": "Bài toán cần giải:",
+      "bar_text": "Xử lý đá nguyên khai kích thước lớn tới 900 mm với công suất 500 TPH, bố trí luồng sàng hợp lý để lấy được cấp phối Dmax 25 mm ngay sau sàng 1 cùng 4 dòng đá xây dựng – đá mi, đồng thời giữ chi phí chạy máy ở mức tối ưu."
+    },
+    {
+      "type": "smart",
+      "section": 3,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "smart",
+      "section": 5,
+      "layout": "split"
+    },
+    {
+      "type": "smart",
+      "section": 6
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {
+          "icon": "speed",
+          "label": "Công suất thiết kế",
+          "value": "500",
+          "unit": "Tấn/giờ"
+        },
+        {
+          "icon": "stone",
+          "label": "Kích thước đá đầu vào",
+          "value": "≤ 900",
+          "unit": "mm"
+        },
+        {
+          "icon": "calendar",
+          "label": "Sản lượng thực tế ước tính",
+          "value": "4.000–5.000",
+          "unit": "Tấn/ngày (8–10 giờ)"
+        },
+        {
+          "icon": "box",
+          "label": "Thành phẩm đầu ra",
+          "value": "5",
+          "unit": "Loại"
+        }
+      ],
+      "checks": [
+        "Cấp phối Dmax 25 mm lấy ngay sau sàng 1",
+        "Giảm tải cho các cấp nghiền phía sau",
+        "Hạn chế đá quay vòng nghiền lại",
+        "Phục vụ dự án của Tập đoàn Vingroup"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-500tph-ca-na/content-3.jpg",
+          "alt": "Phễu cấp liệu, cụm nghiền sơ cấp và băng tải"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-500tph-ca-na/content-2.jpg",
+          "alt": "Cẩu lắp cụm máy nghiền và băng tải"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-500tph-ca-na/content-4.jpg",
+          "alt": "Tập kết thiết bị và lắp đặt tại công trường Cà Ná"
+        },
+        {
+          "src": "assets/img/cms/du-an-day-chuyen-nghien-da-500tph-ca-na/content-1.jpg",
+          "alt": "Mặt bằng tại Cà Ná trước khi lắp đặt"
+        }
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 7,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá dây chuyền nghiền đá công suất lớn.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {
+            "icon": "phone",
+            "label": "Hotline",
+            "value": "0912 712 772",
+            "href": "tel:0912712772",
+            "main": true
+          },
+          {
+            "icon": "chat",
+            "label": "Chat Zalo",
+            "value": "0912 712 772",
+            "href": "https://zalo.me/0912712772"
+          },
+          {
+            "icon": "quote",
+            "label": "Nhận báo giá",
+            "value": "Gửi yêu cầu",
+            "href": "/lien-he/#contactForm"
+          },
+          {
+            "icon": "globe",
+            "label": "Website",
+            "value": "thegioimaynghienda.com",
+            "href": "https://thegioimaynghienda.com/"
+          }
+        ]
+      }
+    }
+  ]
+}

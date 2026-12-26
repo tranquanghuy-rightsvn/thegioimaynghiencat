@@ -1,6 +1,6 @@
 {
   "kept": 1061,
-  "generated_routes": 1138,
+  "generated_routes": 1139,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
@@ -10,6 +10,7 @@
     "/bao-gia-may-nghien-cat-nhan-tao-moi-nhat-cap-nhat-2026-tu-van-cau-hinh-tron-goi/",
     "/day-chuyen-nghien-da-granite-350-tan-gio-binh-phuoc/",
     "/day-chuyen-nghien-da-voi-cong-suat-650tph-tai-thanh-hoa/",
+    "/du-an-day-chuyen-nghien-da-500tph-ca-na/",
     "/du-an-day-chuyen-nghien-da-bazan-350tph-bien-hoa/",
     "/du-an-day-chuyen-nghien-da-cat-nhan-tao-350tph-thai-son-lam-dong/",
     "/du-an-day-chuyen-nghien-da-cat-nhan-tao-400tph-kien-giang/",
@@ -44,6 +45,6 @@
     "/tram-nghien-da-cong-suat-lon-350-1000-tph-giai-phap-cau-hinh-bao-gia-toi-uu-van-hanh/",
     "/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/"
   ],
-  "primary_posts": 264,
+  "primary_posts": 265,
   "tags": 708
 }
