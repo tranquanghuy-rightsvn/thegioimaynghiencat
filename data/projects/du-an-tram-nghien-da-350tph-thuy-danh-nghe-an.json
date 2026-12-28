@@ -1,0 +1,201 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/content-2.jpg",
+    "title_lines": [
+      "Trạm nghiền đá 350TPH",
+      "Thúy Danh tại Nghệ An"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "smart",
+      "part": "intro"
+    },
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/content-1.jpg",
+      "image_alt": "Mỏ đá và hệ thống bể nước tại dự án trạm nghiền đá 350TPH Nghệ An",
+      "badge": "Thực tế tại mỏ",
+      "items": [
+        {
+          "title": "Thực tế tại mỏ",
+          "list": [
+            "Địa điểm: Nghệ An",
+            "Đá Bazan, độ cứng (UCS) 250 – 300+ MPa",
+            "Kích thước đá đầu vào 700 mm"
+          ]
+        },
+        {
+          "title": "Nhu cầu của chủ đầu tư",
+          "list": [
+            "Trạm 350 tấn/giờ, chủ động nguồn đá 1x2 và cát nghiền nhân tạo",
+            "Chạy ổn định trên đá Bazan cứng, tiết kiệm điện và vật tư hao mòn",
+            "Đá và cát đồng đều, hạt tròn đẹp, đạt chuẩn thi công"
+          ]
+        },
+        {
+          "title": "Mục tiêu đặt ra",
+          "list": [
+            "Duy trì ổn định công suất phương án 350 TPH",
+            "Sản xuất đồng bộ đá 1x2 và cát nghiền nhân tạo",
+            "Tối ưu mặt bằng và chi phí vận hành hàng ngày"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {
+          "title": "Nguyên liệu",
+          "list": [
+            "Đá Bazan",
+            "Kích thước đầu vào 700 mm",
+            "UCS 250 – 300+ MPa"
+          ]
+        },
+        {
+          "title": "Công suất",
+          "list": [
+            "Phương án 350 TPH",
+            "2.800–3.500 tấn/ngày khi chạy 8–10 giờ",
+            "Chia tải đều giữa nghiền thô, nghiền tinh và sàng"
+          ]
+        },
+        {
+          "title": "Sản phẩm",
+          "list": [
+            "Đá 1x2",
+            "Cát nghiền nhân tạo"
+          ]
+        },
+        {
+          "title": "Vận hành",
+          "list": [
+            "Xử lý gọn đá Bazan tới 700 mm",
+            "Kiểm soát hạt thoi dẹt và mô-đun cát",
+            "Mặt bằng thuận tiện kiểm tra, bảo dưỡng"
+          ]
+        }
+      ],
+      "bar_title": "Bài toán cần giải:",
+      "bar_text": "Nghiền đá Bazan kích thước tới 700 mm với công suất 350 TPH để ra đồng đều đá 1x2 và cát nghiền nhân tạo chất lượng cao, đồng thời giữ chi phí vận hành ở mức thấp nhất."
+    },
+    {
+      "type": "smart",
+      "section": 3,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "smart",
+      "section": 4,
+      "layout": "split"
+    },
+    {
+      "type": "smart",
+      "section": 5,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {
+          "icon": "speed",
+          "label": "Công suất phương án",
+          "value": "350",
+          "unit": "Tấn/giờ"
+        },
+        {
+          "icon": "stone",
+          "label": "Kích thước đá đầu vào",
+          "value": "700",
+          "unit": "mm"
+        },
+        {
+          "icon": "calendar",
+          "label": "Sản lượng thực tế ước tính",
+          "value": "2.800–3.500",
+          "unit": "Tấn/ngày (8–10 giờ)"
+        },
+        {
+          "icon": "box",
+          "label": "Sản phẩm đầu ra",
+          "value": "2",
+          "unit": "Loại"
+        }
+      ],
+      "checks": [
+        "Đá Bazan, độ cứng (UCS) 250 – 300+ MPa",
+        "Sản phẩm: đá 1x2 và cát nghiền nhân tạo",
+        "Hạn chế đá hồi lưu nghiền lại nhiều lần",
+        "Tiến độ: đã bàn giao"
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 7
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/content-2.jpg",
+          "alt": "Cụm sàng và băng tải trạm nghiền 350TPH"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/content-4.jpg",
+          "alt": "Cẩu lắp băng tải và cụm máy nghiền"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/content-3.jpg",
+          "alt": "Tập kết thiết bị và làm móng tại công trường"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/content-1.jpg",
+          "alt": "Thực tế tại mỏ đá Nghệ An"
+        }
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 8,
+      "contact": {
+        "slogan": "Tư vấn cấu hình và báo giá trạm nghiền đá, cát nghiền nhân tạo.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {
+            "icon": "phone",
+            "label": "Hotline",
+            "value": "0912 712 772",
+            "href": "tel:0912712772",
+            "main": true
+          },
+          {
+            "icon": "chat",
+            "label": "Chat Zalo",
+            "value": "0912 712 772",
+            "href": "https://zalo.me/0912712772"
+          },
+          {
+            "icon": "quote",
+            "label": "Nhận báo giá",
+            "value": "Gửi yêu cầu",
+            "href": "/lien-he/#contactForm"
+          },
+          {
+            "icon": "globe",
+            "label": "Website",
+            "value": "thegioimaynghienda.com",
+            "href": "https://thegioimaynghienda.com/"
+          }
+        ]
+      }
+    }
+  ]
+}

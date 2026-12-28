@@ -543,6 +543,14 @@ body.is-locked { overflow: hidden; }
 .crumbs a { color: #5e5e5e; }
 .crumbs a:hover { color: var(--blue-2); }
 .crumbs [aria-current] { color: #333; }
+/* ảnh bìa đầu trang (Dự án, Liên hệ): tiêu đề đè lên ảnh */
+.page-title--cover { position: relative; display: flex; align-items: flex-end; min-height: clamp(240px, 32vw, 500px); padding: 40px 0 0; border-bottom: 0; background: #0b2a55; overflow: hidden; }
+.page-title--cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(8 32 70 / .85) 0%, rgb(8 32 70 / .4) 45%, rgb(8 32 70 / .12) 100%); }
+.page-title__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.page-title--cover .container { position: relative; z-index: 1; }
+.page-title--cover h1 { font-size: clamp(28px, 3.4vw, 44px); color: #fff; text-shadow: 0 2px 10px rgb(0 0 0 / .45); }
+.page-title--cover .crumbs { width: fit-content; margin: 12px auto 0; padding: 12px 26px; border-radius: 12px 12px 0 0; background: var(--blue-dark); }
+.page-title--cover .crumbs a, .page-title--cover .crumbs [aria-current] { color: #fff; }
 
 .intro { max-width: 860px; margin: 0 auto 34px; text-align: center; color: #444; }
 .intro b { color: var(--title); }
@@ -670,6 +678,8 @@ body.is-locked { overflow: hidden; }
 @media (max-width: 549px) {
   .page-title { padding: 12px 0 10px; }
   .page-title h1 { font-size: 18px; }
+  .page-title--cover { padding: 40px 0 0; }
+  .page-title--cover h1 { font-size: 28px; }
   .partners, .posts--3, .svc-grid { grid-template-columns: 1fr; }
   .filter { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(-1 * var(--pad)) 20px; padding: 0 var(--pad) 4px; scrollbar-width: none; }
   .filter::-webkit-scrollbar { display: none; }

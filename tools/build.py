@@ -42,7 +42,7 @@ import project as project_mod  # tools/project.py - bài dự án theo khung (da
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "html"  # deployable website (Cloudflare serves this folder)
 BASE = "https://thegioimaynghienda.com"
-CSS_VER = "20261216a"
+CSS_VER = "20261228a"
 JS_VER = "20261121a"
 PER_PAGE = 9  # 3 full rows of 3 on desktop; a leftover card on 2-column screens goes wide
 
@@ -1155,13 +1155,26 @@ def sidebar(from_dir: str, current: str | None) -> str:
         </aside>"""
 
 
+def page_banner(name: str, h1: str, crumbs_items, from_dir: str) -> str:
+    """Ảnh bìa ngang đầu trang, tiêu đề đè lên ảnh. Ảnh: assets/img/<name>{,-1024,-640}.webp"""
+    img = lambda s: esc(rel_url(from_dir, f"assets/img/{name}{s}.webp"))
+    return f"""    <div class="page-title page-title--cover">
+      <img class="page-title__bg" src="{img('')}" srcset="{img('-640')} 640w, {img('-1024')} 1024w, {img('')} 1920w" sizes="100vw" alt="" width="1920" height="772" fetchpriority="high">
+      <div class="container">
+        <h1>{esc(h1)}</h1>
+        {crumbs(crumbs_items, from_dir)}
+      </div>
+    </div>"""
+
+
 def archive_page(*, base_path: str, page_no: int, total_pages: int, h1: str,
                   intro: str, posts: list, from_dir: str, crumbs_items,
                   canonical: str, title: str, description: str,
                   nav: str, noindex: bool, item_label: str = "bài viết",
                   lead_html: str = "", hide_empty: bool = False,
                   current_section: str | None = None, total_items: int | None = None,
-                  after_html: str = "", extra_head: str = "", extra_body: str = "") -> str:
+                  after_html: str = "", extra_head: str = "", extra_body: str = "",
+                  banner: str = "", with_sidebar: bool = True) -> str:
     cards = "\n          ".join(post_card(p, from_dir) for p in posts)
     empty = '<p class="list-empty" hidden>Không tìm thấy bài viết phù hợp.</p>'
     if not posts:
@@ -1171,14 +1184,15 @@ def archive_page(*, base_path: str, page_no: int, total_pages: int, h1: str,
     list_tools = f"""<div class="list-tools reveal">
           <p>{count} {item_label} · trang {page_no}/{max(total_pages, 1)}</p>
         </div>""" if posts else ""
-    body = f"""    <div class="page-title">
+    head = page_banner(banner, h1, crumbs_items, from_dir) if banner else f"""    <div class="page-title">
       <div class="container">
         <h1>{esc(h1)}</h1>
         {crumbs(crumbs_items, from_dir)}
       </div>
-    </div>
+    </div>"""
+    body = f"""{head}
     <section class="section">
-      <div class="container with-side">
+      <div class="container{' with-side' if with_sidebar else ''}">
         <div class="with-side__main">
         <div class="intro-note reveal"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><p>{intro}</p></div>
         {lead_html}
@@ -1189,7 +1203,7 @@ def archive_page(*, base_path: str, page_no: int, total_pages: int, h1: str,
         {empty}
         {pager}{after_html}
       </div>
-        {sidebar(from_dir, current_section)}
+        {sidebar(from_dir, current_section) if with_sidebar else ""}
       </div>
     </section>
 {cta_band(from_dir)}"""
@@ -2227,10 +2241,13 @@ def generate_section(key, members, total, model):
             if sec.get("capacity"):
                 lead += "\n        " + capacity_block(from_dir)
             lead += flow_block(key)
-            lead += video_block(members, from_dir)
+            if key != "du-an":  # khách bỏ mục video ở trang Dự án (28/12/2026)
+                lead += video_block(members, from_dir)
             lead += project_block(key, model, from_dir)
             if members and lead.strip():
                 lead += '\n        <h2 class="block-title sec-block">Bài viết</h2>'
+            if members and key == "du-an":
+                lead = '\n        <h2 class="block-title sec-block">Dự án</h2>'
         cr = [("Trang chủ", "/")] + section_crumbs(key, current=n == 1)
         if n > 1:
             cr.append((f"Trang {n}", None))
@@ -2256,7 +2273,8 @@ def generate_section(key, members, total, model):
             canonical=BASE + page_path, title=page_title,
             description=sec["intro"], nav=nav, noindex=n > 1,
             lead_html=lead, hide_empty=bool(lead), current_section=key, total_items=len(members),
-            after_html=after, extra_head=x_head, extra_body=x_body))
+            after_html=after, extra_head=x_head, extra_body=x_body,
+            **({"banner": "banner-du-an", "with_sidebar": False, "item_label": "dự án"} if key == "du-an" else {})))
 
 
 def generate_solutions_landing(section_pages):
