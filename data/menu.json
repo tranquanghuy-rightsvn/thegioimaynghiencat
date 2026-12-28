@@ -156,7 +156,7 @@
       "parent": "thiet-bi",
       "name": "Phụ tùng SKF",
       "path": "/san-pham/phu-tung-skf/",
-      "intro": "Vòng bi SKF chính hãng cho máy nghiền, sàng rung: bạc đạn cầu rãnh sâu, đũa côn, tang trống, gối đỡ SNL, SY, mỡ bôi trơn LGEP 2 và phớt chắn dầu.",
+      "intro": "Vòng bi SKF chính hãng cho máy nghiền, sàng rung: bạc đạn cầu rãnh sâu, đũa côn, tang trống, gối đỡ SNL, SY, mỡ bôi trơn LGEP 2, phớt chắn dầu và dụng cụ bảo trì.",
       "order": 6,
       "products": [
         "Bạc đạn cầu rãnh sâu",
@@ -164,7 +164,8 @@
         "Bạc đạn tang trống",
         "Gối đỡ vòng bi SKF",
         "Mỡ SKF LGEP 2",
-        "Phớt chắn dầu SKF"
+        "Phớt chắn dầu SKF",
+        "Dụng cụ bảo trì SKF"
       ],
       "capacity": false,
       "flow": [],

@@ -1,6 +1,6 @@
 {
   "kept": 1061,
-  "generated_routes": 1141,
+  "generated_routes": 1142,
   "missing_kept": [],
   "redirected_pagination": 2,
   "extra_generated": [
@@ -18,6 +18,7 @@
     "/du-an-day-chuyen-nghien-da-xay-dung-cong-suat-1000tph-tai-ninh-thuan/",
     "/du-an-tram-nghien-da-350tph-thuy-danh-nghe-an/",
     "/du-an-tram-nghien-da-cat-nhan-tao-450tph-binh-duong/",
+    "/dung-cu-bao-tri-skf/",
     "/goi-do-vong-bi-skf/",
     "/kinh-nghiem-dau-tu-tram-nghien-da-650-tph-tai-thanh-hoa/",
     "/may-nghien-da-cong-suat-nho-giai-phap-tai-che-tai-dong-nai/",
@@ -46,6 +47,6 @@
     "/tram-nghien-da-cong-suat-lon-350-1000-tph-giai-phap-cau-hinh-bao-gia-toi-uu-van-hanh/",
     "/trien-khai-du-an-day-chuyen-nghien-da-650tph-tai-thanh-hoa/"
   ],
-  "primary_posts": 266,
+  "primary_posts": 267,
   "tags": 708
 }
