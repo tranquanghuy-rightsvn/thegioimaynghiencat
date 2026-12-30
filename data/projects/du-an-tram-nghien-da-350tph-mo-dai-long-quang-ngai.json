@@ -1,0 +1,200 @@
+{
+  "hero": {
+    "image": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/hero.jpg",
+    "title_lines": [
+      "Trạm nghiền đá 350TPH",
+      "Mỏ Đại Long, Quảng Ngãi"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "smart",
+      "part": "intro"
+    },
+    {
+      "type": "context",
+      "title": "Bối cảnh dự án",
+      "image": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/content-1.jpg",
+      "image_alt": "Toàn cảnh sàng rung và băng tải trạm nghiền đá 350TPH Mỏ Đại Long, Quảng Ngãi",
+      "badge": "Thực tế tại mỏ",
+      "items": [
+        {
+          "title": "Thực tế tại mỏ",
+          "list": [
+            "Địa điểm: Mỏ Đại Long, Quảng Ngãi",
+            "Đá Granite, UCS tham khảo 1.300–1.450 kg/cm²",
+            "Công suất phương án 350 TPH"
+          ]
+        },
+        {
+          "title": "Nhu cầu của chủ đầu tư",
+          "list": [
+            "Trạm 350 tấn/giờ, cấp cốt liệu cho công trình giao thông, khu công nghiệp và trạm trộn",
+            "Nhiều cỡ thành phẩm trên một dây chuyền, dễ bán theo mùa vụ",
+            "Chạy bền trên đá Granite, ít dừng máy, tiết kiệm điện"
+          ]
+        },
+        {
+          "title": "Mục tiêu đặt ra",
+          "list": [
+            "Giữ vững công suất phương án 350 TPH",
+            "Ra đủ 6 nhóm sản phẩm",
+            "Đá đẹp hạt, giảm vật tư hao mòn trên từng tấn đá"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Thông tin bài toán",
+      "cards": [
+        {
+          "title": "Nguyên liệu",
+          "list": [
+            "Đá Granite",
+            "UCS tham khảo 1.300–1.450 kg/cm²"
+          ]
+        },
+        {
+          "title": "Công suất",
+          "list": [
+            "Phương án 350 TPH",
+            "Ước tính 2.800–3.500 tấn/ngày khi chạy 8–10 giờ"
+          ]
+        },
+        {
+          "title": "Sản phẩm",
+          "list": [
+            "Cát nghiền",
+            "Đá 1x2, đá 2x4, đá 0x4",
+            "Mi sàng, mi bụi"
+          ]
+        },
+        {
+          "title": "Vận hành",
+          "list": [
+            "Phân tải hợp lý giữa các cấp nghiền và sàng",
+            "Tránh dồn ứ liệu",
+            "Mặt bằng gọn, dễ bảo dưỡng định kỳ"
+          ]
+        }
+      ],
+      "bar_title": "Bài toán cần giải:",
+      "bar_text": "Triển khai trạm nghiền đá Granite 350 TPH tại Mỏ Đại Long (Quảng Ngãi) đáp ứng đủ 6 dòng sản phẩm xây dựng và cát nghiền, vận hành ổn định sau bàn giao và kiểm soát tốt chi phí trên từng tấn thành phẩm."
+    },
+    {
+      "type": "smart",
+      "section": 3,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "smart",
+      "section": 4,
+      "layout": "split"
+    },
+    {
+      "type": "smart",
+      "section": 5,
+      "layout": "split",
+      "image_side": "left"
+    },
+    {
+      "type": "results",
+      "title": "Thông số dự án",
+      "stats": [
+        {
+          "icon": "speed",
+          "label": "Công suất phương án",
+          "value": "350",
+          "unit": "Tấn/giờ"
+        },
+        {
+          "icon": "stone",
+          "label": "Độ cứng (UCS) tham khảo",
+          "value": "1.300–1.450",
+          "unit": "kg/cm²"
+        },
+        {
+          "icon": "calendar",
+          "label": "Sản lượng ước tính",
+          "value": "2.800–3.500",
+          "unit": "Tấn/ngày (8–10 giờ)"
+        },
+        {
+          "icon": "box",
+          "label": "Sản phẩm đầu ra",
+          "value": "6",
+          "unit": "Loại"
+        }
+      ],
+      "checks": [
+        "Đá đầu vào: đá Granite",
+        "Sản phẩm: cát nghiền, đá 1x2, 2x4, 0x4, mi sàng, mi bụi",
+        "Hạn chế đá quay vòng nghiền lại nhiều lần",
+        "Tiến độ: đã bàn giao"
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Hình ảnh dự án",
+      "images": [
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/gallery-5.jpg",
+          "alt": "Toàn cảnh trạm nghiền 350TPH Mỏ Đại Long"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/gallery-2.jpg",
+          "alt": "Băng tải thành phẩm, sàng rung và guồng rửa cát"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/gallery-3.jpg",
+          "alt": "Cụm sàng, guồng rửa cát và sàng tách nước"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/gallery-4.jpg",
+          "alt": "Cụm sàng phân loại và băng tải"
+        },
+        {
+          "src": "assets/img/cms/du-an-tram-nghien-da-350tph-mo-dai-long-quang-ngai/gallery-1.jpg",
+          "alt": "Thực tế tại Mỏ Đại Long"
+        }
+      ]
+    },
+    {
+      "type": "smart",
+      "section": 7,
+      "contact": {
+        "slogan": "Chọn đúng máy – Chạy bền bỉ – Tối ưu chi phí trên từng tấn đá.",
+        "name": "THANH LONG JSC – MÁY NGHIỀN ĐÁ THANH LONG",
+        "actions": [
+          {
+            "icon": "phone",
+            "label": "Hotline",
+            "value": "0912 712 772",
+            "href": "tel:0912712772",
+            "main": true
+          },
+          {
+            "icon": "chat",
+            "label": "Chat Zalo",
+            "value": "0912 712 772",
+            "href": "https://zalo.me/0912712772"
+          },
+          {
+            "icon": "quote",
+            "label": "Nhận báo giá",
+            "value": "Gửi yêu cầu",
+            "href": "/lien-he/#contactForm"
+          },
+          {
+            "icon": "globe",
+            "label": "Website",
+            "value": "thegioimaynghienda.com",
+            "href": "https://thegioimaynghienda.com/"
+          }
+        ]
+      }
+    }
+  ]
+}
